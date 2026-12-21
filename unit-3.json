@@ -1,0 +1,853 @@
+{
+ "id": 3,
+ "label": "الوحدة الثالثة",
+ "title": "Protect Nature, Protect Future",
+ "titleAr": "احمي الطبيعة، احمي المستقبل",
+ "part": "الترم الأول",
+ "source": "منهج إنجليزي الصف الثالث الثانوي ٢٠٢٥/٢٠٢٦ — الوحدة ٣ (صفحات ٣٦–٤٦)",
+ "tagline": "تغير المناخ والعدالة المناخية، وأفعال الاستنتاج في الحاضر والماضي، والمقال الإقناعي.",
+ "examMinutes": 15,
+ "ztona": [
+  {
+   "t": "تغير المناخ في الوحدة مش مشكلة بيئية بس، هي قضية عدالة: الدول الصناعية هي السبب الأكبر، والمجتمعات الفقيرة والمهمّشة هي اللي بتتحمّل الأذى الأكبر.",
+   "why": "الجملة دي هي محور نص الوحدة الأول، وأي سؤال عن «مين السبب» و«مين اللي بيتأذى» بيرجع لنفس الفكرة: المسؤولية مش متوزعة بالعدل.",
+   "ex": {
+    "q": "ليه بنقول إن تغير المناخ قضية عدالة؟",
+    "steps": [
+     "شوف مين بينتج الانبعاثات أكتر: الدول الصناعية.",
+     "شوف مين بيتأذى أكتر: الدول الفقيرة والمجتمعات المهمّشة.",
+     "الخلاصة: اللي عمل أقل ضرر بيتحمل أكتر ضرر."
+    ],
+    "a": "لأن اللي بيساهم أقل في الانبعاثات هو اللي بيتحمل أكبر أثر."
+   },
+   "ask": "اشرح بكلامك معنى climate justice.",
+   "ans": "إن حلول المناخ لازم تكون عادلة: توزيع المسؤولية والتكاليف بعدل، وسماع صوت المجتمعات اللي بتتأذى أكتر."
+  },
+  {
+   "t": "أفعال الاستنتاج في الحاضر: must (متأكد إنها صح) / may-might-could (احتمال) / can't (متأكد إنها غلط).",
+   "why": "النسبة بتفرق: must من ٩٥ لـ ١٠٠٪، might حوالي ٣٠٪، can't صفر. السؤال غالبًا بيحط موقف ويطلب درجة اليقين.",
+   "ex": {
+    "q": "Her lights are off. She ......... be at home.",
+    "steps": [
+     "الدليل عكس الفكرة (النور مقفول).",
+     "يبقى مش ممكن تكون موجودة.",
+     "الإجابة: can't."
+    ],
+    "a": "can't"
+   },
+   "ask": "هات مثال على must be ومثال على might be.",
+   "ans": "She must be tired, she worked all day. / She might be in the library, I'm not sure."
+  },
+  {
+   "t": "أفعال الاستنتاج في الماضي: must have + p.p. / may-might have + p.p. / can't have + p.p.",
+   "why": "بنستخدمها لما بنفسّر حاجة حصلت بالفعل. الدليل موجود، إحنا بس بنستنتج السبب.",
+   "ex": {
+    "q": "The streets are flooded. There ......... a heavy storm last night.",
+    "steps": [
+     "النتيجة موجودة دلوقتي (فيضان).",
+     "السبب في الماضي، ومتأكدين منه.",
+     "الإجابة: must have been."
+    ],
+    "a": "must have been"
+   },
+   "ask": "إيه الفرق بين must have وcan't have؟",
+   "ans": "must have = متأكد إنه حصل، can't have = متأكد إنه محصلش."
+  },
+  {
+   "t": "للّوم والتحسّر: should have + p.p. (كان المفروض تعمل) و shouldn't have + p.p. (كان المفروض متعملش).",
+   "why": "الكلام عن الماضي اللي مش ممكن يتغير، فالفعل لازم يكون have + p.p. مش مصدر.",
+   "ex": {
+    "q": "The state ......... in sea walls many years ago.",
+    "steps": [
+     "حاجة كان المفروض تحصل في الماضي.",
+     "يبقى should have + p.p.",
+     "الإجابة: should have invested."
+    ],
+    "a": "should have invested"
+   },
+   "ask": "اكتب جملة لوم على صاحبك اللي مسمعش نصيحتك.",
+   "ans": "You should have listened to me before you booked the tickets."
+  },
+  {
+   "t": "المقال الإقناعي بيعتمد على ٥ حاجات: رأي واضح، أسباب وأدلة، استمالة عاطفية، لغة إقناع (must/should/urgent)، ودعوة لاتخاذ إجراء.",
+   "why": "الفرق بينه وبين المقال الجدلي إن الإقناعي بيركّز على تحريك القارئ، مش بس عرض الرأي والرأي الآخر.",
+   "ex": {
+    "q": "إيه اللي ناقص في فقرة: Climate change is bad. It affects everyone. We should care.",
+    "steps": [
+     "فيها رأي لكن مفيش دليل.",
+     "مفيش أرقام ولا أمثلة.",
+     "مفيش دعوة واضحة لعمل محدد."
+    ],
+    "a": "دليل أو مثال + دعوة لاتخاذ إجراء"
+   },
+   "ask": "اكتب سؤال بلاغي يصلح لمقال إقناعي عن البيئة.",
+   "ans": "What will we leave for our children if we do nothing today?"
+  },
+  {
+   "t": "أرقام ونسب في نص الوحدة العلمي: سطح البحر كان أعلى ٨٢ مم من متوسط ١٩٨٣، والتوقعات ارتفاع ٠٫٢–٢ متر بحلول ٢١٠٠، و٢٧٥ مليون شخص في مناطق ساحلية منخفضة.",
+   "why": "أسئلة القراءة بتسأل عن الأرقام دي بالنص، فحفظها بيوفر وقت.",
+   "ex": {
+    "q": "كم شخص معرّض للفيضانات في المناطق الساحلية المنخفضة؟",
+    "steps": [
+     "دور على الرقم في النص.",
+     "النص قال 275 million.",
+     "متضيّعش الوقت في حسابات."
+    ],
+    "a": "٢٧٥ مليون شخص"
+   },
+   "ask": "إيه السببين الرئيسيين لارتفاع سطح البحر؟",
+   "ans": "ذوبان الأنهار الجليدية والصفائح الجليدية، والتمدد الحراري لمياه البحر."
+  }
+ ],
+ "vocab": [
+  {
+   "w": "bear the brunt",
+   "type": "idiom",
+   "ar": "يتحمّل الجزء الأكبر من الأذى",
+   "tag": 1,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "greenhouse gas emissions",
+   "type": "n.",
+   "ar": "انبعاثات غازات الدفيئة",
+   "tag": 1,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "marginalized",
+   "type": "adj.",
+   "ar": "مهمّش / ضعيف النفوذ",
+   "tag": 1,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "equity",
+   "type": "n.",
+   "ar": "عدالة وإنصاف",
+   "tag": 1,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "drought",
+   "type": "n.",
+   "ar": "جفاف طويل",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "tangible",
+   "type": "adj.",
+   "ar": "ملموس وواضح",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "empowerment",
+   "type": "n.",
+   "ar": "تمكين",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "policies",
+   "type": "n.",
+   "ar": "سياسات",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "sustainable",
+   "type": "adj.",
+   "ar": "مستدام",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "activists",
+   "type": "n.",
+   "ar": "نشطاء",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "take the heat",
+   "type": "idiom",
+   "ar": "يتحمّل النقد أو اللوم",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "shoulder the burden",
+   "type": "idiom",
+   "ar": "يتحمّل مسؤولية صعبة",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "face the music",
+   "type": "idiom",
+   "ar": "يواجه نتائج أفعاله",
+   "tag": 0,
+   "src": "درس ١ · ص ٣٧"
+  },
+  {
+   "w": "meteorologist",
+   "type": "n.",
+   "ar": "خبير أرصاد جوية",
+   "tag": 1,
+   "src": "درس ٢ · ص ٤٠"
+  },
+  {
+   "w": "forecast",
+   "type": "n.",
+   "ar": "توقعات الجو",
+   "tag": 1,
+   "src": "درس ٢ · ص ٤٠"
+  },
+  {
+   "w": "heat wave",
+   "type": "n.",
+   "ar": "موجة حر",
+   "tag": 1,
+   "src": "درس ٢ · ص ٤٠"
+  },
+  {
+   "w": "extreme weather",
+   "type": "n.",
+   "ar": "طقس متطرف",
+   "tag": 1,
+   "src": "درس ٢ · ص ٤٠"
+  },
+  {
+   "w": "scorching",
+   "type": "adj.",
+   "ar": "حارق شديد الحرارة",
+   "tag": 1,
+   "src": "درس ٢ · ص ٤٠"
+  },
+  {
+   "w": "pessimistic",
+   "type": "adj.",
+   "ar": "متشائم",
+   "tag": 1,
+   "src": "درس ٢ · ص ٤٠"
+  },
+  {
+   "w": "overcast",
+   "type": "adj.",
+   "ar": "غائم رمادي",
+   "tag": 0,
+   "src": "درس ٢ · ص ٣٩"
+  },
+  {
+   "w": "humid",
+   "type": "adj.",
+   "ar": "حار ورطب",
+   "tag": 0,
+   "src": "درس ٢ · ص ٣٩"
+  },
+  {
+   "w": "phenomenon",
+   "type": "n.",
+   "ar": "ظاهرة",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "accompanied",
+   "type": "adj.",
+   "ar": "مصحوب بـ",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "potential",
+   "type": "n./adj.",
+   "ar": "إمكانية / محتمل",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "migration",
+   "type": "n.",
+   "ar": "هجرة ونزوح",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "large-scale",
+   "type": "adj.",
+   "ar": "واسع النطاق",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "expansion",
+   "type": "n.",
+   "ar": "تمدد وتوسع",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "indicates",
+   "type": "v.",
+   "ar": "يشير إلى",
+   "tag": 1,
+   "src": "درس ٤ · ص ٤٥"
+  },
+  {
+   "w": "glacier",
+   "type": "n.",
+   "ar": "نهر جليدي",
+   "tag": 0,
+   "src": "درس ٤ · ص ٤٤"
+  },
+  {
+   "w": "thermal expansion",
+   "type": "n.",
+   "ar": "تمدد حراري",
+   "tag": 0,
+   "src": "درس ٤ · ص ٤٤"
+  },
+  {
+   "w": "projections",
+   "type": "n.",
+   "ar": "توقعات مستقبلية",
+   "tag": 0,
+   "src": "درس ٤ · ص ٤٤"
+  },
+  {
+   "w": "adaptation",
+   "type": "n.",
+   "ar": "تكيّف",
+   "tag": 0,
+   "src": "درس ٤ · ص ٤٤"
+  },
+  {
+   "w": "amphibious architecture",
+   "type": "n.",
+   "ar": "عمارة برمائية",
+   "tag": 0,
+   "src": "درس ٤ · ص ٤٤"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Modals of Deduction",
+   "sub": "أفعال الاستنتاج · حاضر وماضي",
+   "point": "must = متأكد إنها صح، may/might/could = احتمال، can't = متأكد إنها غلط. وفي الماضي زوّد have + p.p.",
+   "rules": [
+    {
+     "h": "في الحاضر",
+     "form": "must / may / might / could / can't + مصدر",
+     "p": "Her lights are on, she must be at home. / That can't be his bag."
+    },
+    {
+     "h": "في الماضي",
+     "form": "modal + have + p.p.",
+     "p": "Someone must have forgotten to switch them off. / They can't have heard the announcement."
+    },
+    {
+     "h": "درجة اليقين",
+     "p": "must ٩٥–١٠٠٪، may/could حوالي ٥٠٪، might حوالي ٣٠٪، can't صفر."
+    },
+    {
+     "h": "فرق مهم",
+     "p": "must للاستنتاج مش للإلزام، و mustn't = ممنوع، و don't have to = مش لازم."
+    }
+   ],
+   "table": {
+    "head": [
+     "المعنى",
+     "الحاضر",
+     "الماضي"
+    ],
+    "rows": [
+     [
+      "متأكد إنه صح",
+      "must be",
+      "must have been"
+     ],
+     [
+      "احتمال",
+      "may / might be",
+      "may / might have been"
+     ],
+     [
+      "متأكد إنه غلط",
+      "can't be",
+      "can't have been"
+     ],
+     [
+      "لوم أو تحسّر",
+      "should be",
+      "should have been"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "e": "You haven't eaten since morning, you must be hungry.",
+     "a": "متأكد إنه جعان، الدليل واضح."
+    },
+    {
+     "e": "The garden looks wet. It must have rained last night.",
+     "a": "استنتاج في الماضي بدليل حاضر."
+    },
+    {
+     "e": "The alarm didn't go off; it must have been turned off by mistake.",
+     "a": "مجهول في الماضي مع must have."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "She must be know the answer.",
+     "r": "She must know the answer.",
+     "n": "بعد must مصدر بدون be/تصريف."
+    },
+    {
+     "w": "He must have went early.",
+     "r": "He must have gone early.",
+     "n": "بعد have لازم past participle."
+    },
+    {
+     "w": "It can't be rained yesterday.",
+     "r": "It can't have rained yesterday.",
+     "n": "الاستنتاج في الماضي محتاج have + p.p."
+    }
+   ]
+  },
+  {
+   "title": "should have للّوم والتحسّر",
+   "sub": "Blame and Regret",
+   "point": "should have + p.p. = كان المفروض تعمل، و shouldn't have + p.p. = كان المفروض متعملش.",
+   "rules": [
+    {
+     "h": "اللوم",
+     "form": "should have + p.p.",
+     "p": "You should have finished this task three hours ago."
+    },
+    {
+     "h": "التحسّر",
+     "form": "shouldn't have + p.p.",
+     "p": "You shouldn't have eaten all that sugar."
+    },
+    {
+     "h": "الفرق عن should",
+     "p": "should + مصدر للنصيحة عن الحاضر أو المستقبل، و should have للماضي اللي فات."
+    }
+   ],
+   "examples": [
+    {
+     "e": "It was raining. You should have taken an umbrella.",
+     "a": "كان المفروض تاخد شمسية، وده لوم على الماضي."
+    },
+    {
+     "e": "The state should have invested in sea walls years ago.",
+     "a": "تحسّر على قرار قديم."
+    },
+    {
+     "e": "You look tired. You should go to bed earlier.",
+     "a": "نصيحة للحاضر، فمفيش have."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "You should went to bed earlier.",
+     "r": "You should have gone to bed earlier.",
+     "n": "اللوم في الماضي محتاج have + p.p."
+    },
+    {
+     "w": "You should have eat more vegetables.",
+     "r": "You should eat more vegetables.",
+     "n": "نصيحة للحاضر: should + مصدر بدون have."
+    },
+    {
+     "w": "They shouldn't have listened to the warnings.",
+     "r": "They should have listened to the warnings.",
+     "n": "المعنى انقلب: التحذيرات كان المفروض يسمعوها."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "Persuasive Essay",
+   "purpose": "مقال إقناعي ١٨٠–٢٠٠ كلمة هدفه يحرّك القارئ، مش يعرض رأيين بس.",
+   "steps": [
+    {
+     "h": "رأي واضح",
+     "p": "ابدأ بموقفك في جملة واحدة صريحة."
+    },
+    {
+     "h": "أسباب وأدلة",
+     "p": "أرقام أو أمثلة أو تجارب، مش كلام عام."
+    },
+    {
+     "h": "استمالة عاطفية",
+     "p": "خوف أو أمل أو فخر، بجملة واحدة مش صفحة."
+    },
+    {
+     "h": "لغة إقناع",
+     "p": "must / should / urgent / we all know + سؤال بلاغي."
+    },
+    {
+     "h": "دعوة لاتخاذ إجراء",
+     "p": "قول للقارئ يعمل إيه بالتحديد."
+    }
+   ],
+   "phrases": [
+    "We all know that…",
+    "It is urgent that…",
+    "We must act now before…",
+    "What will happen if we do nothing?",
+    "Every small action counts.",
+    "Join us and start today."
+   ],
+   "sample": "Small actions, big impact. We all know that climate change is no longer a distant threat. It is here, in the heat waves, the floods, and the dry seasons. One person cannot stop it, but millions of small decisions can slow it down. If every family reduced its waste and used less electricity, the effect would be enormous. What will we leave for our children if we do nothing today? We must act now, not tomorrow. Start with one habit this week: carry a reusable bottle, switch off unused lights, or plant a tree. Small actions, repeated by many, become the change we need."
+  },
+  {
+   "title": "Descriptive Essay",
+   "purpose": "وصف ١٨٠–٢٠٠ كلمة: إيه اللي ممكن يحصل لو الدول ما خدتش احتياطات عاجلة.",
+   "steps": [
+    {
+     "h": "مشهد افتتاحي",
+     "p": "ابدأ بصورة حسية: حرارة، صوت، لون."
+    },
+    {
+     "h": "تفاصيل بالحواس",
+     "p": "شكل المكان، صوته، ريحته، إحساس الناس."
+    },
+    {
+     "h": "ربط بالسبب",
+     "p": "اربط كل تفصيلة بقرار أو إهمال."
+    },
+    {
+     "h": "خاتمة",
+     "p": "جملة تعكس المشهد أو نداء قصير."
+    }
+   ],
+   "phrases": [
+    "The air feels heavy and thick…",
+    "You can hear…",
+    "Rows of empty shops…",
+    "People walk with…",
+    "Nothing here is as it used to be."
+   ],
+   "sample": "The street where I grew up is unrecognisable. The air feels heavy, and the heat does not leave even after sunset. Shops that once sold ice cream now stand behind sandbags. You can hear the sea at night, closer than it should be, and neighbours talk about moving inland. Children play on a narrow strip of dry ground where a garden used to be. Nothing here is dramatic in a film sense; it is quiet, slow, and constant. This is what a missing sea wall looks like."
+  }
+ ],
+ "content": [
+  {
+   "h": "قراءة ١ — Climate Justice and Activism",
+   "p": "الدول الصناعية مسؤولة عن أغلب الانبعاثات، والمجتمعات الفقيرة بتتحمل النتائج. مبادرات شبابية زي Youth Climate Lab بتعمل مشروعات طاقة نظيفة وإعادة تدوير."
+  },
+  {
+   "h": "قراءة ٢ — Global Climate",
+   "p": "نص علمي عن ارتفاع سطح البحر: ٨٢ مم أعلى من ١٩٨٣، توقعات ٠٫٢–٢ متر بحلول ٢١٠٠، سببين (ذوبان الجليد + التمدد الحراري)، ٢٧٥ مليون شخص في مناطق منخفضة، وحلول تكيّف زي العمارة البرمائية."
+  },
+  {
+   "h": "استماع ١ — Interview with a Meteorologist",
+   "p": "مقابلة راديو مع خبير أرصاد عن تغيّر جو مصر، ودقة التوقعات، وتوقعاته للمستقبل."
+  },
+  {
+   "h": "استماع ٢ — Coastal Cities",
+   "p": "الإسكندرية ومخاطر ارتفاع البحر: فيضانات، صيادين، محلات، وحواجز بحرية وحملات توعية."
+  },
+  {
+   "h": "مواقف وتحدث",
+   "p": "مناقشات ومجموعات عن دور الشباب في حركة العدالة المناخية، وعرض آراء مؤيدة ومعارضة للتوقعات."
+  },
+  {
+   "h": "قراءة تحليلية",
+   "p": "نص عن «الأفعال الصغيرة» وخصائص الكتابة الإقناعية، وتمارين على تحديد الخصائص داخل النص."
+  }
+ ],
+ "keyPoints": [
+  "must / can't للاستنتاج القوي، may / might / could للاحتمال.",
+  "الاستنتاج في الماضي: modal + have + p.p.",
+  "should have + p.p. للّوم، و should + مصدر للنصيحة في الحاضر.",
+  "المقال الإقناعي بيركّز على الدعوة لاتخاذ إجراء، مش على عرض رأيين.",
+  "أرقام نص المناخ: ٨٢ مم، ٠٫٢–٢ متر، ٢٧٥ مليون شخص."
+ ],
+ "quiz": [
+  {
+   "q": "إيه الفرق بين must be وmust have been؟",
+   "a": "الأولى استنتاج في الحاضر، والتانية استنتاج في الماضي."
+  },
+  {
+   "q": "إمتى نستخدم can't have + p.p.؟",
+   "a": "لما نكون متأكدين إن حاجة محصلتش في الماضي."
+  },
+  {
+   "q": "إيه الفرق بين should وshould have؟",
+   "a": "should للنصيحة في الحاضر أو المستقبل، should have للّوم على حاجة فاتت."
+  },
+  {
+   "q": "إيه أول حاجة بيميّز المقال الإقناعي؟",
+   "a": "رأي واضح من الأول ودعوة لاتخاذ إجراء في الآخر."
+  },
+  {
+   "q": "إيه السببين الرئيسيين لارتفاع سطح البحر؟",
+   "a": "ذوبان الجليد والتمدد الحراري لمياه البحر."
+  }
+ ],
+ "exam": [
+  {
+   "q": "You haven't eaten since morning, you ......... be hungry.",
+   "o": [
+    "must",
+    "might",
+    "can't",
+    "should"
+   ],
+   "a": 0,
+   "why": "دليل قوي ⇒ استنتاج قوي: must be.",
+   "owhy": [
+    "",
+    "might احتمال ضعيف، والدليل هنا قوي.",
+    "can't عكس المعنى.",
+    "should للنصيحة مش للاستنتاج."
+   ]
+  },
+  {
+   "q": "That ......... be his bag; it's too small.",
+   "o": [
+    "can't",
+    "must",
+    "could",
+    "shouldn't"
+   ],
+   "a": 0,
+   "why": "الدليل بينفي الفكرة ⇒ can't be.",
+   "owhy": [
+    "",
+    "must تأكيد، والمعنى هنا نفي.",
+    "could احتمال، والدليل نافي.",
+    "shouldn't مش فعل استنتاج هنا."
+   ]
+  },
+  {
+   "q": "The garden looks wet. It ......... have rained last night.",
+   "o": [
+    "must",
+    "might",
+    "can't",
+    "should"
+   ],
+   "a": 0,
+   "why": "النتيجة واضحة والسبب متأكد منه ⇒ must have.",
+   "owhy": [
+    "",
+    "might احتمال، والدليل هنا قوي.",
+    "can't نفي، والحديقة مبلولة فعلًا.",
+    "should للّوم مش للاستنتاج."
+   ]
+  },
+  {
+   "q": "The alarm didn't go off; it ......... have been turned off by mistake.",
+   "o": [
+    "must",
+    "might",
+    "can't",
+    "should"
+   ],
+   "a": 0,
+   "why": "استنتاج قوي في الماضي بصيغة المجهول: must have been + p.p.",
+   "owhy": [
+    "",
+    "might أضعف من المطلوب مع «I'm sure».",
+    "can't ينفي، والجملة بتأكد.",
+    "should للّوم."
+   ]
+  },
+  {
+   "q": "They ......... have heard the announcement; they didn't show up.",
+   "o": [
+    "can't",
+    "must",
+    "may",
+    "should"
+   ],
+   "a": 0,
+   "why": "لو سمعوا كانوا جم، فمستبعد جدًا إنهم سمعوا ⇒ can't have.",
+   "owhy": [
+    "",
+    "must تأكيد، والمعنى نفي.",
+    "may احتمال، والدليل أقوى من كده.",
+    "should للّوم."
+   ]
+  },
+  {
+   "q": "The state ......... in sea walls many years ago.",
+   "o": [
+    "should have invested",
+    "should invest",
+    "must invest",
+    "should be investing"
+   ],
+   "a": 0,
+   "why": "لوم على قرار ماضي ⇒ should have + p.p.",
+   "owhy": [
+    "",
+    "should invest نصيحة للحاضر.",
+    "must invest إلزام حاضر.",
+    "should be investing استمرار حاضر."
+   ]
+  },
+  {
+   "q": "You look tired. You ......... to bed earlier tonight.",
+   "o": [
+    "should go",
+    "should have gone",
+    "must have gone",
+    "can't go"
+   ],
+   "a": 0,
+   "why": "نصيحة عن المستقبل ⇒ should + مصدر.",
+   "owhy": [
+    "",
+    "should have gone لوم على اللي فات.",
+    "must have gone استنتاج ماضي.",
+    "can't go نفي إمكانية."
+   ]
+  },
+  {
+   "q": "It was raining. You ......... an umbrella.",
+   "o": [
+    "should have taken",
+    "should take",
+    "must take",
+    "can't have taken"
+   ],
+   "a": 0,
+   "why": "لوم على حاجة كان المفروض تحصل في الماضي ⇒ should have + p.p.",
+   "owhy": [
+    "",
+    "should take نصيحة للحاضر.",
+    "must take إلزام حاضر.",
+    "can't have taken نفي ماضي."
+   ]
+  },
+  {
+   "q": "Climate change is a matter of ......... because those who caused the least harm suffer the most.",
+   "o": [
+    "equity",
+    "efficiency",
+    "expansion",
+    "automation"
+   ],
+   "a": 0,
+   "why": "equity = عدالة وإنصاف، وهي فكرة العدالة المناخية.",
+   "owhy": [
+    "",
+    "efficiency = كفاءة.",
+    "expansion = تمدد.",
+    "automation = أتمتة."
+   ]
+  },
+  {
+   "q": "Low-income communities ......... of climate change; they face the worst floods and droughts.",
+   "o": [
+    "bear the brunt",
+    "take the heat",
+    "face the music",
+    "climb the ladder"
+   ],
+   "a": 0,
+   "why": "bear the brunt = يتحمّل الجزء الأكبر من الأذى.",
+   "owhy": [
+    "",
+    "take the heat = يتحمل النقد.",
+    "face the music = يواجه النتائج.",
+    "climb the ladder = يترقى في الشغل."
+   ]
+  },
+  {
+   "q": "The scientist explained the strange natural ......... to the students.",
+   "o": [
+    "phenomenon",
+    "migration",
+    "equity",
+    "initiative"
+   ],
+   "a": 0,
+   "why": "phenomenon = ظاهرة طبيعية.",
+   "owhy": [
+    "",
+    "migration = هجرة.",
+    "equity = عدالة.",
+    "initiative = مبادرة."
+   ]
+  },
+  {
+   "q": "A long period of dangerously hot weather is a ......... .",
+   "o": [
+    "heat wave",
+    "forecast",
+    "glacier",
+    "projection"
+   ],
+   "a": 0,
+   "why": "heat wave = موجة حر طويلة وخطيرة.",
+   "owhy": [
+    "",
+    "forecast = توقعات الجو.",
+    "glacier = نهر جليدي.",
+    "projection = توقع مستقبلي."
+   ]
+  },
+  {
+   "q": "The red light on the machine ......... that it is not working properly.",
+   "o": [
+    "indicates",
+    "accompanies",
+    "adapts",
+    "invests"
+   ],
+   "a": 0,
+   "why": "indicates = يشير إلى أو يدل على.",
+   "owhy": [
+    "",
+    "accompanies = يصاحب.",
+    "adapts = يتكيف.",
+    "invests = يستثمر."
+   ]
+  },
+  {
+   "q": "Rising temperatures cause the ......... of seawater, which raises sea levels.",
+   "o": [
+    "thermal expansion",
+    "erosion",
+    "migration",
+    "forecast"
+   ],
+   "a": 0,
+   "why": "thermal expansion = تمدد حراري بسبب الحرارة.",
+   "owhy": [
+    "",
+    "erosion = تآكل.",
+    "migration = هجرة.",
+    "forecast = توقعات."
+   ]
+  },
+  {
+   "q": "The country adopted a ......... plan to protect its whole coastline.",
+   "o": [
+    "large-scale",
+    "pessimistic",
+    "scorching",
+    "humid"
+   ],
+   "a": 0,
+   "why": "large-scale = واسع النطاق، ويناسب خطة لكل الساحل.",
+   "owhy": [
+    "",
+    "pessimistic = متشائم.",
+    "scorching = حارق.",
+    "humid = رطب."
+   ]
+  }
+ ]
+}

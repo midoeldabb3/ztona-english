@@ -21,10 +21,10 @@
    "title": "The Power of Machines",
    "titleAr": "قوة الآلات",
    "part": "الترم الأول",
-   "status": "soon",
+   "status": "ready",
    "file": "unit-2.json",
-   "words": 0,
-   "examCount": 0,
+   "words": 33,
+   "examCount": 15,
    "summary": "الآلات في مصر من الروافع للأتمتة، والكلام المنقول (تقارير وأوامر)، والمقال الجدلي."
   },
   {
@@ -33,10 +33,10 @@
    "title": "Protect Nature, Protect Future",
    "titleAr": "احمي الطبيعة",
    "part": "الترم الأول",
-   "status": "soon",
+   "status": "ready",
    "file": "unit-3.json",
-   "words": 0,
-   "examCount": 0,
+   "words": 33,
+   "examCount": 15,
    "summary": "تغير المناخ والعدالة المناخية، وأفعال الاستنتاج في الحاضر والماضي، والمقال الإقناعي."
   },
   {

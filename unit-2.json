@@ -1,0 +1,844 @@
+{
+ "id": 2,
+ "label": "الوحدة الثانية",
+ "title": "The Power of Machines",
+ "titleAr": "قوة الآلات",
+ "part": "الترم الأول",
+ "source": "منهج إنجليزي الصف الثالث الثانوي ٢٠٢٥/٢٠٢٦ — الوحدة ٢ (صفحات ٢٤–٣٥)",
+ "tagline": "الآلات في مصر من الروافع للأتمتة، والكلام المنقول (تقارير وأوامر)، والمقال الجدلي.",
+ "examMinutes": 15,
+ "ztona": [
+  {
+   "t": "الوحدة بتحكي رحلة الآلات في مصر: روافع ومنحدرات في الأهرامات، محالج قطن ومحركات بخارية في الثورة الصناعية، ودلوقتي أتمتة وذكاء اصطناعي، مع الحفاظ على التراث بمسح ثلاثي الأبعاد.",
+   "why": "كل نص في الوحدة بيربط بين «الأداة» و«أثرها على الناس»: ناس بتخاف من البطالة، وناس بتقول الآلة بتزوّد الإنتاجية. فالسؤال بيتسأل دايمًا عن التأثير مش عن الاختراع نفسه.",
+   "ex": {
+    "q": "ليه بعض الحرف التقليدية اختفت؟",
+    "steps": [
+     "دور في النص على كلمة crafts.",
+     "السبب المذكور: الآلات خدت مكانها بعد استيراد الماكينات.",
+     "الإجابة مش «الناس بطلت تحبها»، هي إن الآلة حلت محلها."
+    ],
+    "a": "لأن الآلات حلت محل الشغل اليدوي."
+   },
+   "ask": "اشرح بكلامك: إزاي مصر بتجمع بين القديم والجديد؟",
+   "ans": "بإنها بتستخدم تقنية حديثة زي المسح ثلاثي الأبعاد في المتاحف عشان تحافظ على الآثار، وبتدخل الأتمتة في الصناعة في نفس الوقت."
+  },
+  {
+   "t": "في الكلام المنقول (Reported Speech) بترجّع الزمن خطوة للوراء: present → past، past → past perfect، will → would، can → could.",
+   "why": "لأنك بتنقل كلام اتقال في الماضي، فالجملة الأصلية بتبقى «أقدم» من لحظة النقل. القاعدة اسمها backshift.",
+   "ex": {
+    "q": "The teacher said, \"Ancient Egyptians built the pyramids.\" (report it)",
+    "steps": [
+     "built ماضي بسيط.",
+     "الماضي بيرجع خطوة لـ past perfect.",
+     "النتيجة: The teacher said that ancient Egyptians had built the pyramids."
+    ],
+    "a": "said that ancient Egyptians had built the pyramids"
+   },
+   "ask": "إمتى مش بنغيّر الزمن أصلًا؟",
+   "ans": "لما فعل النقل يكون حاضر (says) أو لما الكلام يكون حقيقة ثابتة زي Water boils at 100."
+  },
+  {
+   "t": "الأوامر والطلبات في الكلام المنقول بتتحول لـ to + مصدر، والنهي not to + مصدر، مع told/ordered/asked/warned + مفعول.",
+   "why": "الأمر مش جملة خبرية، فمينفعش ننقله بـ that. لازم فعل نقل + مفعول + to + فعل.",
+   "ex": {
+    "q": "\"Don't touch the controls!\" (report it)",
+    "steps": [
+     "نهي = not to + مصدر.",
+     "الفعل المناسب warn/tell + مفعول.",
+     "النتيجة: She warned us not to touch the controls."
+    ],
+    "a": "She warned us not to touch the controls."
+   },
+   "ask": "إيه الفرق بين told وasked في النقل؟",
+   "ans": "told للأمر المباشر، وasked للطلب المؤدب اللي جاي في صورة سؤال زي Could you…?"
+  },
+  {
+   "t": "المقال الجدلي (Argumentative Essay) مش رأي واحد: لازم تعرض الرأي التاني وترد عليه، وإلا يبقى مقال رأي مش جدلي.",
+   "why": "الامتحان بيسأل عن وظيفة الفقرة، فلو عرفت إن الفقرة اللي فيها Some people say هي «الرأي المخالف»، هتجاوب بسرعة.",
+   "ex": {
+    "q": "إيه وظيفة الجملة: Some people say uniforms limit personal expression. However, students can show personality in other ways.",
+    "steps": [
+     "الجزء الأول بيعرض رأي مخالف.",
+     "However بيرد عليه.",
+     "يبقى الفقرة = عرض الرأي المخالف والرد عليه."
+    ],
+    "a": "opposing view + refutation"
+   },
+   "ask": "اكتب جملة تعرض رأي مخالف وترد عليه في سطرين.",
+   "ans": "Some people say phones help students learn. However, they usually use them for games during lessons."
+  },
+  {
+   "t": "كلمات التقنية في الوحدة بتتسأل بمعناها الوظيفي: troubleshoot = يحدد المشكلة ويحلها، offline = مش متصل، drivers = برامج تعريف الجهاز.",
+   "why": "الأسئلة بتحط الكلمة في موقف (طابعة مش شغالة، جهاز مش متصل) والسؤال عن المعنى، فمش محتاج تحفظ ترجمة حرفية، محتاج تفهم وظيفتها.",
+   "ex": {
+    "q": "The printer shows as offline. What does offline mean?",
+    "steps": [
+     "offline = off + line.",
+     "يعني الجهاز مش موصول بالشبكة.",
+     "الإجابة: not connected to the network."
+    ],
+    "a": "not connected to the network"
+   },
+   "ask": "هات مثال على troubleshoot من حياتك.",
+   "ans": "لما النت يقطع، بفصل الراوتر وأشغّله تاني وأشوف المشكلة في الجهاز ولا في الخط."
+  }
+ ],
+ "vocab": [
+  {
+   "w": "dynasty",
+   "type": "n.",
+   "ar": "سلالة حاكمة",
+   "tag": 2,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "sophisticated",
+   "type": "adj.",
+   "ar": "متقدّم / معقّد تقنيًا",
+   "tag": 2,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "infrastructure",
+   "type": "n.",
+   "ar": "البنية التحتية",
+   "tag": 2,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "lever",
+   "type": "n.",
+   "ar": "رافعة",
+   "tag": 2,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "cotton gin",
+   "type": "n.",
+   "ar": "مِحلج القطن",
+   "tag": 1,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "adopt",
+   "type": "v.",
+   "ar": "يتبنّى فكرة أو تقنية",
+   "tag": 1,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "initiative",
+   "type": "n.",
+   "ar": "مبادرة",
+   "tag": 1,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "machinery",
+   "type": "n.",
+   "ar": "آلات ومعدات",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٥"
+  },
+  {
+   "w": "ramp",
+   "type": "n.",
+   "ar": "منحدر",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٥"
+  },
+  {
+   "w": "productivity",
+   "type": "n.",
+   "ar": "إنتاجية",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٥"
+  },
+  {
+   "w": "automation",
+   "type": "n.",
+   "ar": "أتمتة",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٥"
+  },
+  {
+   "w": "artifact",
+   "type": "n.",
+   "ar": "قطعة أثرية",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٥"
+  },
+  {
+   "w": "steam engine",
+   "type": "n.",
+   "ar": "محرك بخاري",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٥"
+  },
+  {
+   "w": "lay the groundwork",
+   "type": "idiom",
+   "ar": "يهيّئ الأساس",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "full steam ahead",
+   "type": "idiom",
+   "ar": "يتقدّم بأقصى سرعة",
+   "tag": 0,
+   "src": "درس ١ · ص ٢٦"
+  },
+  {
+   "w": "drivers",
+   "type": "n.",
+   "ar": "برامج تعريف الجهاز",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "version",
+   "type": "n.",
+   "ar": "نسخة / إصدار",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "right-click",
+   "type": "v.",
+   "ar": "يضغط بالزر الأيمن",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "troubleshoot",
+   "type": "v.",
+   "ar": "يحدد المشكلة ويحلها",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "urgency",
+   "type": "n.",
+   "ar": "إلحاح / ضرورة سريعة",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "cables",
+   "type": "n.",
+   "ar": "كابلات وأسلاك",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "offline",
+   "type": "adj.",
+   "ar": "غير متصل بالشبكة",
+   "tag": 1,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "updated",
+   "type": "adj.",
+   "ar": "محدَّث",
+   "tag": 0,
+   "src": "درس ٢ · ص ٢٨"
+  },
+  {
+   "w": "technician",
+   "type": "n.",
+   "ar": "فنّي",
+   "tag": 0,
+   "src": "درس ٢ · ص ٢٧"
+  },
+  {
+   "w": "automated",
+   "type": "adj.",
+   "ar": "مؤتمت",
+   "tag": 2,
+   "src": "درس ٤ · ص ٣٣"
+  },
+  {
+   "w": "efficiency",
+   "type": "n.",
+   "ar": "كفاءة وفعالية",
+   "tag": 2,
+   "src": "درس ٤ · ص ٣٢"
+  },
+  {
+   "w": "household",
+   "type": "adj.",
+   "ar": "منزلي",
+   "tag": 1,
+   "src": "درس ٤ · ص ٣٣"
+  },
+  {
+   "w": "appliances",
+   "type": "n.",
+   "ar": "أجهزة منزلية",
+   "tag": 1,
+   "src": "درس ٤ · ص ٣٣"
+  },
+  {
+   "w": "chores",
+   "type": "n.",
+   "ar": "أعمال منزلية",
+   "tag": 1,
+   "src": "درس ٤ · ص ٣٣"
+  },
+  {
+   "w": "track",
+   "type": "v.",
+   "ar": "يتتبّع / يراقب",
+   "tag": 1,
+   "src": "درس ٤ · ص ٣٣"
+  },
+  {
+   "w": "standstill",
+   "type": "n.",
+   "ar": "توقف تام",
+   "tag": 1,
+   "src": "درس ٤ · ص ٣٣"
+  },
+  {
+   "w": "spellcheck",
+   "type": "n.",
+   "ar": "المدقق الإملائي",
+   "tag": 0,
+   "src": "درس ٤ · ص ٣٢"
+  },
+  {
+   "w": "scanners",
+   "type": "n.",
+   "ar": "أجهزة مسح",
+   "tag": 0,
+   "src": "درس ٤ · ص ٣٢"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Reported Statements",
+   "sub": "الكلام المنقول · الجمل الخبرية",
+   "point": "لما تنقل كلام حد، الزمن بيرجع خطوة للوراء، والضمائر وظروف الزمان والمكان بتتغير.",
+   "rules": [
+    {
+     "h": "التكوين",
+     "form": "said / told + (that) + جملة",
+     "p": "told لازم بعدها مفعول (told me)، و said من غير مفعول."
+    },
+    {
+     "h": "تغيير الزمن",
+     "p": "present → past، past → past perfect، will → would، can → could، must → had to، may → might."
+    },
+    {
+     "h": "تغيير الضمائر والظروف",
+     "p": "I → he/she، we → they، tomorrow → the next day، yesterday → the day before، ago → before، here → there، this → that."
+    },
+    {
+     "h": "لما الزمن ميتغيرش",
+     "p": "لو فعل النقل حاضر (says/tells)، أو الكلام حقيقة ثابتة، أو لسه حصل حالًا."
+    }
+   ],
+   "table": {
+    "head": [
+     "",
+     "مباشر",
+     "منقول"
+    ],
+    "rows": [
+     [
+      "present",
+      "We use solar energy",
+      "they used solar energy"
+     ],
+     [
+      "past",
+      "Ancient Egyptians built the pyramids",
+      "they had built the pyramids"
+     ],
+     [
+      "will",
+      "I will visit the museum tomorrow",
+      "he would visit the museum the next day"
+     ],
+     [
+      "can",
+      "Machines can work all day",
+      "machines could work all day"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "e": "The engineer said, \"We use solar energy.\"",
+     "a": "The engineer said that they used solar energy."
+    },
+    {
+     "e": "The historian said, \"They have made a 3D model.\"",
+     "a": "The historian said that they had made a 3D model."
+    },
+    {
+     "e": "He said, \"We will visit the museum tomorrow.\"",
+     "a": "He said that they would visit the museum the next day."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "He told me that he will comes tomorrow.",
+     "r": "He told me that he would come the next day.",
+     "n": "will → would، والفعل بعد would مصدر بدون s."
+    },
+    {
+     "w": "She said me that she was tired.",
+     "r": "She told me that she was tired.",
+     "n": "said مش بتاخد مفعول، told هي اللي تاخده."
+    },
+    {
+     "w": "He said that he is working now.",
+     "r": "He said that he was working then.",
+     "n": "present continuous → past continuous، و now → then."
+    }
+   ]
+  },
+  {
+   "title": "Reported Commands & Requests",
+   "sub": "نقل الأوامر والطلبات",
+   "point": "الأمر بيتنقل بـ told/ordered + مفعول + to + مصدر، والنهي بـ not to + مصدر، والطلب بـ asked + to + مصدر.",
+   "rules": [
+    {
+     "h": "الأوامر",
+     "form": "told / ordered / warned + object + to + inf",
+     "p": "\"Turn off the machine!\" → The supervisor told me to turn off the machine."
+    },
+    {
+     "h": "النهي",
+     "form": "not to + inf",
+     "p": "\"Don't touch the controls!\" → She warned us not to touch the controls."
+    },
+    {
+     "h": "الطلبات",
+     "form": "asked + object + to + inf",
+     "p": "\"Could you check the system?\" → He asked me to check the system."
+    }
+   ],
+   "examples": [
+    {
+     "e": "The teacher said, \"Please write your name.\"",
+     "a": "The teacher asked us to write our names."
+    },
+    {
+     "e": "The doctor said, \"Take this medicine twice a day.\"",
+     "a": "The doctor told me to take that medicine twice a day."
+    },
+    {
+     "e": "He said, \"Can you update the software of my computer?\"",
+     "a": "He asked me to update the software of his computer."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "The police officer told us not drive without a seat belt.",
+     "r": "The police officer told us not to drive without a seat belt.",
+     "n": "النهي دايمًا not to + مصدر."
+    },
+    {
+     "w": "He told me that close the door.",
+     "r": "He told me to close the door.",
+     "n": "الأمر مبيتنقلش بـ that."
+    },
+    {
+     "w": "She asked me to helping her.",
+     "r": "She asked me to help her.",
+     "n": "بعد to مصدر بدون ing."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "Process Description",
+   "purpose": "وصف آلة أو جهاز مألوف، ١٨٠–٢٠٠ كلمة: إيه هو، إزاي بيشتغل، وتحذيرات السلامة.",
+   "steps": [
+    {
+     "h": "مقدمة",
+     "p": "الجهاز إيه ووظيفته في سطرين."
+    },
+    {
+     "h": "خطوات مرتّبة",
+     "p": "First / Next / Then / After that / Finally، خطوة في كل جملة."
+    },
+    {
+     "h": "تحذيرات",
+     "p": "Make sure you… / Be careful not to… / Never… without…"
+    },
+    {
+     "h": "خاتمة",
+     "p": "الفايدة أو رأيك في الجهاز."
+    }
+   ],
+   "phrases": [
+    "First, plug the device in…",
+    "Next, press the power button…",
+    "Make sure you…",
+    "Be careful not to…",
+    "Never use it without…",
+    "Finally, check that…"
+   ],
+   "sample": "A photocopier is a machine that copies documents quickly. First, plug it in and switch it on. Next, place the paper face down on the glass and close the lid. Then choose the number of copies and press the green button. Make sure you do not open the lid while it is printing, and never leave paper jammed inside. Finally, collect your copies and switch the machine off. It saves time in schools and offices, but it needs regular maintenance."
+  },
+  {
+   "title": "Argumentative Essay",
+   "purpose": "مقال جدلي ١٨٠–٢٠٠ كلمة: رأي واضح + أسباب + رأي مخالف + رد + خاتمة.",
+   "steps": [
+    {
+     "h": "مقدمة",
+     "p": "خلفية الموضوع + ادعاءك (thesis) في جملة واحدة."
+    },
+    {
+     "h": "سبب أول",
+     "p": "سبب + مثال أو دليل."
+    },
+    {
+     "h": "سبب تاني",
+     "p": "سبب تاني + دليل."
+    },
+    {
+     "h": "الرأي المخالف",
+     "p": "Some people say… وبعدها However, I disagree because…"
+    },
+    {
+     "h": "خاتمة",
+     "p": "أعد ادعاءك ولخّص، واختم بجملة حاسمة."
+    }
+   ],
+   "phrases": [
+    "I believe that…",
+    "In my opinion…",
+    "Firstly,…",
+    "Another reason is…",
+    "For example,…",
+    "Some people say that…",
+    "On the other hand,…",
+    "However, I disagree because…",
+    "This may be true, but…",
+    "In conclusion,…",
+    "To sum up,…"
+   ],
+   "sample": "Many schools now allow mobile phones in class. I believe phones should be banned during lessons. Firstly, they distract students: a single notification can break concentration for minutes. Another reason is fairness, because not every student owns an expensive phone. Some people say phones are useful learning tools. However, I disagree because most students use them for games and social media, not for research. In conclusion, phones can be helpful, but inside the classroom they do more harm than good."
+  }
+ ],
+ "content": [
+  {
+   "h": "قراءة ١ — Machines in Egypt",
+   "p": "من الروافع والمنحدرات في الأهرامات، لمحالج القطن والمحركات البخارية في الثورة الصناعية، للذكاء الاصطناعي والأتمتة اليوم، مع مسح ثلاثي الأبعاد بيحافظ على الآثار."
+  },
+  {
+   "h": "قراءة ٢ — Our Machine-Driven World",
+   "p": "أجهزة البيت (غسالات ومايكروويف ومكانس)، الشغل (كمبيوترات وروبوتات في المصانع)، الصحة (ساعات ذكية وأجهزة أشعة)، والخوف من الاعتماد الزايد على الآلات."
+  },
+  {
+   "h": "استماع ١ — Technical Support Call",
+   "p": "عميلة بتتصل بالدعم الفني: الطابعة offline، فحص الكابلات، تحديث التعريفات، ونصايح لتجنّب المشكلة تاني."
+  },
+  {
+   "h": "استماع ٢ — The Role of Machines",
+   "p": "ممرضين ومدير مصنع ومدرّس بيتكلموا عن الآلات: بتشتغل طول اليوم من غير تعب، لكن مش بديل كامل عن الإنسان."
+  },
+  {
+   "h": "مواقف وتحدث",
+   "p": "عرض اختراع آلة بتحل مشكلة في مصر (إيه هي، بتساعد إزاي، ممكن تعمل مشاكل إيه)، وإعطاء تعليمات فنية ونقلها للفصل."
+  },
+  {
+   "h": "مهارة قراءة",
+   "p": "استخدام سياق الجملة لتخمين معنى كلمة مش مألوفة (Context Clues) قبل اللجوء للقاموس."
+  }
+ ],
+ "keyPoints": [
+  "الكلام المنقول بيرجّع الزمن خطوة، وبيغيّر الضمائر وظروف الزمان والمكان.",
+  "told + مفعول، said من غير مفعول.",
+  "الأمر: told/ordered + to + مصدر، والنهي: not to + مصدر، والطلب: asked + to + مصدر.",
+  "المقال الجدلي لازم فيه رأي مخالف ورد عليه، مش رأي واحد بس.",
+  "كلمات التقنية بتتسأل بوظيفتها: troubleshoot، offline، drivers، automated."
+ ],
+ "quiz": [
+  {
+   "q": "إيه الفرق بين said و told في النقل؟",
+   "a": "said مش بتاخد مفعول، told لازم بعدها مفعول (told me)."
+  },
+  {
+   "q": "إزاي تنقل سؤال طلب زي Could you check the system؟",
+   "a": "asked + مفعول + to + مصدر: He asked me to check the system."
+  },
+  {
+   "q": "إمتى الزمن ميتغيرش في الكلام المنقول؟",
+   "a": "لو فعل النقل حاضر، أو الكلام حقيقة ثابتة زي Water boils at 100."
+  },
+  {
+   "q": "إيه وظيفة فقرة الرأي المخالف في المقال الجدلي؟",
+   "a": "إنها تعرض رأي الطرف التاني، وبعدها ترد عليه عشان مقالك يبقى متوازن ومقنع."
+  },
+  {
+   "q": "إيه معنى troubleshoot؟",
+   "a": "تحديد المشكلة وحلها خطوة بخطوة."
+  }
+ ],
+ "exam": [
+  {
+   "q": "The engineer said that machines ......... jobs easier.",
+   "o": [
+    "made",
+    "makes",
+    "are making",
+    "has made"
+   ],
+   "a": 0,
+   "why": "بعد said that بيرجع الزمن خطوة: makes → made.",
+   "owhy": [
+    "",
+    "makes مضارع، ومش بيتنقل كده بعد said.",
+    "are making مش بيتحول للشكل ده.",
+    "has made مش التحويل الصح من makes."
+   ]
+  },
+  {
+   "q": "He said that their house ......... a long time ago.",
+   "o": [
+    "had been built",
+    "is built",
+    "built",
+    "has been built"
+   ],
+   "a": 0,
+   "why": "ماضي + مجهول ⇒ past perfect passive: had been built.",
+   "owhy": [
+    "",
+    "is built مضارع.",
+    "built مبني للمعلوم.",
+    "has been built مش متوافق مع a long time ago."
+   ]
+  },
+  {
+   "q": "She told me ......... the door.",
+   "o": [
+    "to close",
+    "close",
+    "closing",
+    "closed"
+   ],
+   "a": 0,
+   "why": "الأمر في الكلام المنقول: told + مفعول + to + مصدر.",
+   "owhy": [
+    "",
+    "close من غير to غلط بعد told.",
+    "closing مرفوض بعد to هنا.",
+    "closed تصريف ماضي، ومش مصدر."
+   ]
+  },
+  {
+   "q": "The teacher asked us ......... quiet.",
+   "o": [
+    "to be",
+    "be",
+    "being",
+    "is"
+   ],
+   "a": 0,
+   "why": "asked + مفعول + to + مصدر: asked us to be.",
+   "owhy": [
+    "",
+    "be لوحدها من غير to غلط.",
+    "being مش مصدر.",
+    "is مش مصدر."
+   ]
+  },
+  {
+   "q": "He told me ......... that button.",
+   "o": [
+    "not to touch",
+    "to not touch",
+    "not touch",
+    "no touching"
+   ],
+   "a": 0,
+   "why": "النهي المنقول: not to + مصدر.",
+   "owhy": [
+    "",
+    "الترتيب الصح not to مش to not.",
+    "not touch من غير to غلط.",
+    "no touching مش الشكل المطلوب."
+   ]
+  },
+  {
+   "q": "\"Could you update the software?\" He ......... me to update it.",
+   "o": [
+    "asked",
+    "said",
+    "told that",
+    "warned"
+   ],
+   "a": 0,
+   "why": "الطلب المؤدب اللي في صورة سؤال بيتنقل بـ asked + to.",
+   "owhy": [
+    "",
+    "said مش بتاخد مفعول ولا to.",
+    "told that مش الشكل الصح لنقل طلب.",
+    "warned للتحذير مش للطلب."
+   ]
+  },
+  {
+   "q": "The manager said that machines ......... work all day without getting tired.",
+   "o": [
+    "could",
+    "can",
+    "will",
+    "may"
+   ],
+   "a": 0,
+   "why": "can بيرجع خطوة لـ could في الكلام المنقول.",
+   "owhy": [
+    "",
+    "can مضارع ومش متوافق مع said.",
+    "will → would مش will.",
+    "may → might مش may."
+   ]
+  },
+  {
+   "q": "The factory has ......... systems, so most products are packed without human help.",
+   "o": [
+    "automated",
+    "manual",
+    "offline",
+    "sophisticatedly"
+   ],
+   "a": 0,
+   "why": "automated = مؤتمت، وده اللي يناسب «من غير تدخل بشري».",
+   "owhy": [
+    "",
+    "manual = يدوي، عكس المعنى.",
+    "offline = مش متصل، ومش وصف للنظام هنا.",
+    "sophisticatedly حال مش صفة."
+   ]
+  },
+  {
+   "q": "The technician tried to ......... the printer problem step by step.",
+   "o": [
+    "troubleshoot",
+    "track",
+    "adopt",
+    "update"
+   ],
+   "a": 0,
+   "why": "troubleshoot = يحدد المشكلة ويحلها خطوة بخطوة.",
+   "owhy": [
+    "",
+    "track = يتتبع.",
+    "adopt = يتبنى.",
+    "update = يحدّث، ومش حل مشكلة."
+   ]
+  },
+  {
+   "q": "The website was ......... yesterday, so we could not open it.",
+   "o": [
+    "offline",
+    "updated",
+    "automated",
+    "sophisticated"
+   ],
+   "a": 0,
+   "why": "offline = مش متصل بالشبكة، وده سبب إن الموقع مفتحش.",
+   "owhy": [
+    "",
+    "updated = محدَّث، ومش سبب تعطّل.",
+    "automated = مؤتمت.",
+    "sophisticated = متقدّم."
+   ]
+  },
+  {
+   "q": "Washing machines and fridges are common household ......... .",
+   "o": [
+    "appliances",
+    "chores",
+    "cables",
+    "drivers"
+   ],
+   "a": 0,
+   "why": "appliances = أجهزة منزلية، وهي اللي بتتوصف بالكلمة دي.",
+   "owhy": [
+    "",
+    "chores = أعمال منزلية، مش أجهزة.",
+    "cables = كابلات.",
+    "drivers = برامج تعريف."
+   ]
+  },
+  {
+   "q": "After the power cut, all the machines came to a complete ......... .",
+   "o": [
+    "standstill",
+    "productivity",
+    "initiative",
+    "efficiency"
+   ],
+   "a": 0,
+   "why": "come to a standstill = يتوقف تمامًا.",
+   "owhy": [
+    "",
+    "productivity = إنتاجية.",
+    "initiative = مبادرة.",
+    "efficiency = كفاءة."
+   ]
+  },
+  {
+   "q": "Smartwatches can ......... your heart rate and sleep quality.",
+   "o": [
+    "track",
+    "adopt",
+    "troubleshoot",
+    "trap"
+   ],
+   "a": 0,
+   "why": "track = يتتبع ويراقب البيانات.",
+   "owhy": [
+    "",
+    "adopt = يتبنى.",
+    "troubleshoot = يحل مشكلة.",
+    "trap = يحبس، ومش معنى المراقبة هنا."
+   ]
+  },
+  {
+   "q": "The museum uses 3D scanning to preserve ancient ......... .",
+   "o": [
+    "artifacts",
+    "cables",
+    "appliances",
+    "drivers"
+   ],
+   "a": 0,
+   "why": "artifacts = قطع أثرية، وهي اللي بتتحفظ في المتاحف.",
+   "owhy": [
+    "",
+    "cables = كابلات.",
+    "appliances = أجهزة منزلية.",
+    "drivers = برامج تعريف."
+   ]
+  },
+  {
+   "q": "Which sentence is structurally correct?",
+   "o": [
+    "He told me not to be late.",
+    "He said to not be late.",
+    "He told to not be late.",
+    "He told me to not be late."
+   ],
+   "a": 0,
+   "why": "told + مفعول + not to + مصدر، والترتيب الصح not to.",
+   "owhy": [
+    "",
+    "said مش بتاخد to في الأمر.",
+    "told من غير مفعول ناقصة.",
+    "الترتيب to not غلط."
+   ]
+  }
+ ]
+}
