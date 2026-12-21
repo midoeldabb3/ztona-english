@@ -1,0 +1,789 @@
+{
+ "id": 6,
+ "label": "الوحدة السادسة",
+ "title": "Let's Hang Out!",
+ "titleAr": "خلّينا نخرج",
+ "part": "الترم الأول",
+ "source": "منهج إنجليزي الصف الثالث الثانوي ٢٠٢٥/٢٠٢٦ — الوحدة ٦ (صفحات ٨٢–٩٥)",
+ "tagline": "التواصل الاجتماعي والصداقة، ونقل الأسئلة، وكتابة مراجعة (Review).",
+ "examMinutes": 15,
+ "ztona": [
+  {
+   "t": "الوحدة بتقول إن الخروج مع الأصحاب مش رفاهية: بيقلل التوتر، بيقوّي المناعة، بيطوّل العمر، وبيعلّمك مهارات اجتماعية زي التعاطف والتسوية (compromise).",
+   "why": "نصوص الوحدة بتعدّد الفوايد دي بالأرقام والدراسات، فالسؤال بيتسأل عن الفايدة الأساسية مش عن التفاصيل.",
+   "ex": {
+    "q": "إيه أهم فايدة صحية للتواصل الاجتماعي حسب النص؟",
+    "steps": [
+     "النص ذكر هرمونات بتقلل التوتر، ومناعة أقوى، وعمر أطول.",
+     "الفايدة الأشمل: صحة نفسية وجسدية أحسن.",
+     "متختارش فايدة جانبية زي «فلوس أكتر»."
+    ],
+    "a": "بيقلل التوتر وبيقوّي المناعة"
+   },
+   "ask": "اشرح بكلامك ليه الجودة أهم من الكمية في الصداقة.",
+   "ans": "لأن صديق واحد قريب بيسندك وقت الشدة أحسن من عشر معارف سطحيين."
+  },
+  {
+   "t": "التقنية بتوصل الناس لكن ممكن تحل محل اللقاء الحقيقي: النص بيقول إن أونلاين مفيد بس مش بديل كامل عن المواجهة.",
+   "why": "الوحدة مش ضد التقنية، هي بتوازن. السؤال اللي بيقول «إيه رأي الكاتب» إجابته متوازنة مش متطرفة.",
+   "ex": {
+    "q": "إيه موقف الكاتب من التواصل أونلاين؟",
+    "steps": [
+     "النص قال إنه بيخلي التواصل أسهل.",
+     "وقال كمان إن في ناس بتفضّله عن اللقاء الحقيقي.",
+     "الموقف: مفيد لكن مش بديل."
+    ],
+    "a": "مفيد لكن مش بديل عن اللقاء الحقيقي"
+   },
+   "ask": "إيه التحديات اللي بتمنع الناس من الخروج؟",
+   "ans": "ضيق الوقت والجداول المزدحمة، وتغيّر دايرة الأصدقاء مع السنين، وكثرة خيارات الترفيه."
+  },
+  {
+   "t": "نقل الأسئلة (Reported Questions): مفيش قلب ولا علامة استفهام، ونستخدم if/whether لسؤال Yes/No، وأداة الاستفهام للسؤال Wh-.",
+   "why": "السؤال المنقول بيبقى جملة خبرية في الشكل، والزمن بيرجع خطوة. الغلطة الشهيرة: استخدام do/did جوه النقل.",
+   "ex": {
+    "q": "\"Where did you stay?\" he asked. (report it)",
+    "steps": [
+     "أداة الاستفهام where.",
+     "شيل did وحوّل الفعل لماضي: had stayed.",
+     "الترتيب: فاعل قبل فعل."
+    ],
+    "a": "He asked where I had stayed."
+   },
+   "ask": "إيه الفرق بين نقل سؤال Yes/No ونقل سؤال Wh-؟",
+   "ans": "الأول بياخد if أو whether، والتاني بياخد أداة الاستفهام نفسها."
+  },
+  {
+   "t": "أخطاء النقل الشائعة: She asked do I want… / He asked me where did I want… / They asked can we meet…",
+   "why": "الغلط دايمًا في نفس الحاجة: سايب صيغة السؤال زي ما هي. بعد النقل لازم ترتيب خبرى وزمن أقدم.",
+   "ex": {
+    "q": "صحّح: She asked me why I didn't came to the party.",
+    "steps": [
+     "didn't + مصدر، مش ماضي.",
+     "وفي النقل بترجع خطوة: hadn't come.",
+     "الصح: She asked me why I hadn't come to the party."
+    ],
+    "a": "why I hadn't come"
+   },
+   "ask": "صحّح: They asked can we meet earlier.",
+   "ans": "They asked if they could meet earlier."
+  },
+  {
+   "t": "المراجعة (Review) في آخر الوحدة أربع أجزاء: مقدمة ورأي عام، تفاصيل، إيجابيات وسلبيات، خاتمة وتوصية.",
+   "why": "الامتحان بيسأل عن وظيفة العبارات: I really enjoyed = رأي إيجابي، I wouldn't recommend = توصية سلبية.",
+   "ex": {
+    "q": "إيه وظيفة العبارة: The best thing about it was the food.",
+    "steps": [
+     "بتشيد بجزء معين.",
+     "مش توصية عامة.",
+     "الوظيفة: إبراز نقطة إيجابية."
+    ],
+    "a": "إبراز نقطة إيجابية"
+   },
+   "ask": "اكتب جملة توصية لفيلم عجبك.",
+   "ans": "I'd recommend it to anyone who enjoys a slow, emotional story."
+  },
+  {
+   "t": "تعبيرات الوحدة: hit the town (تخرج وتنبسط)، stand by your side (تسند حد)، in thin and thick (في الرخا والشدة)، pale as a ghost.",
+   "why": "التعبير بيتسأل عن معناه في سياق، مش عن ترجمته الحرفية.",
+   "ex": {
+    "q": "We decided to ......... and celebrate her promotion.",
+    "steps": [
+     "السياق: احتفال وخروج.",
+     "التعبير المناسب: hit the town.",
+     "مش «hit the road» اللي معناها تسافر."
+    ],
+    "a": "hit the town"
+   },
+   "ask": "استخدم stand by your side في جملة.",
+   "ans": "A true friend stands by your side when everyone else leaves."
+  }
+ ],
+ "vocab": [
+  {
+   "w": "mortifying",
+   "type": "adj.",
+   "ar": "مُحرج جدًا",
+   "tag": 2,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "dull",
+   "type": "adj.",
+   "ar": "ممل وباهت",
+   "tag": 2,
+   "src": "درس ١ · ص ٨٤"
+  },
+  {
+   "w": "pale",
+   "type": "adj.",
+   "ar": "شاحب",
+   "tag": 2,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "glamorous",
+   "type": "adj.",
+   "ar": "ساحر وأنيق",
+   "tag": 2,
+   "src": "درس ١ · ص ٨٥"
+  },
+  {
+   "w": "promotion",
+   "type": "n.",
+   "ar": "ترقية",
+   "tag": 1,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "disaster",
+   "type": "n.",
+   "ar": "كارثة",
+   "tag": 1,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "unaware",
+   "type": "adj.",
+   "ar": "غير مدرك",
+   "tag": 1,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "clumsy",
+   "type": "adj.",
+   "ar": "أخرق",
+   "tag": 1,
+   "src": "درس ١ · ص ٨٥"
+  },
+  {
+   "w": "sociable",
+   "type": "adj.",
+   "ar": "اجتماعي",
+   "tag": 1,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "unbearable",
+   "type": "adj.",
+   "ar": "لا يُحتمل",
+   "tag": 0,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "helpless",
+   "type": "adj.",
+   "ar": "عاجز",
+   "tag": 0,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "splashed",
+   "type": "v.",
+   "ar": "رشّ ونثر سائل",
+   "tag": 0,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "salt shaker",
+   "type": "n.",
+   "ar": "زجاجة الملح",
+   "tag": 2,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "hit the town",
+   "type": "idiom",
+   "ar": "تخرج وتنبسط في المدينة",
+   "tag": 0,
+   "src": "درس ١ · ص ٨٤"
+  },
+  {
+   "w": "stand by your side",
+   "type": "idiom",
+   "ar": "تقف جنب حد وتسنده",
+   "tag": 0,
+   "src": "درس ١ · ص ٨٤"
+  },
+  {
+   "w": "in thin and thick",
+   "type": "idiom",
+   "ar": "في الرخا والشدة",
+   "tag": 0,
+   "src": "درس ١ · ص ٨٣"
+  },
+  {
+   "w": "socializing",
+   "type": "n.",
+   "ar": "التفاعل الاجتماعي",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "hormones",
+   "type": "n.",
+   "ar": "هرمونات",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "strengthen",
+   "type": "v.",
+   "ar": "يقوّي",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "maintain",
+   "type": "v.",
+   "ar": "يحافظ على",
+   "tag": 2,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "depression",
+   "type": "n.",
+   "ar": "اكتئاب",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "anxiety",
+   "type": "n.",
+   "ar": "قلق",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "superficially",
+   "type": "adv.",
+   "ar": "سطحيًا",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "well-being",
+   "type": "n.",
+   "ar": "رفاهية وسلامة نفسية",
+   "tag": 1,
+   "src": "درس ٢ · ص ٨٦"
+  },
+  {
+   "w": "immune system",
+   "type": "n.",
+   "ar": "جهاز المناعة",
+   "tag": 0,
+   "src": "درس ٢ · ص ٨٧"
+  },
+  {
+   "w": "overwhelming",
+   "type": "adj.",
+   "ar": "طاغٍ / صعب التحمل",
+   "tag": 2,
+   "src": "درس ٤ · ص ٩٠"
+  },
+  {
+   "w": "interaction",
+   "type": "n.",
+   "ar": "تفاعل",
+   "tag": 1,
+   "src": "درس ٤ · ص ٩٠"
+  },
+  {
+   "w": "compromise",
+   "type": "n.",
+   "ar": "تسوية متبادلة",
+   "tag": 1,
+   "src": "درس ٤ · ص ٩٠"
+  },
+  {
+   "w": "packed",
+   "type": "adj.",
+   "ar": "مزدحم ومليان",
+   "tag": 1,
+   "src": "درس ٤ · ص ٩٠"
+  },
+  {
+   "w": "destructive",
+   "type": "adj.",
+   "ar": "مدمّر",
+   "tag": 1,
+   "src": "درس ٤ · ص ٩٠"
+  },
+  {
+   "w": "entertainment",
+   "type": "n.",
+   "ar": "ترفيه",
+   "tag": 1,
+   "src": "درس ٤ · ص ٩٠"
+  },
+  {
+   "w": "empathy",
+   "type": "n.",
+   "ar": "تعاطف",
+   "tag": 0,
+   "src": "درس ٤ · ص ٩٠"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Reported Questions",
+   "sub": "نقل الأسئلة",
+   "point": "السؤال المنقول جملة خبرية: مفيش قلب، مفيش do/did، مفيش علامة استفهام، والزمن بيرجع خطوة.",
+   "rules": [
+    {
+     "h": "سؤال Yes/No",
+     "form": "asked + if / whether + جملة",
+     "p": "\"Do you want to hang out?\" → She asked if I wanted to hang out."
+    },
+    {
+     "h": "سؤال Wh-",
+     "form": "asked + أداة + فاعل + فعل",
+     "p": "\"Where did you stay?\" → He asked where I had stayed."
+    },
+    {
+     "h": "تغيير الزمن",
+     "p": "present → past، past → past perfect، can → could، will → would."
+    },
+    {
+     "h": "كلمات النقل",
+     "p": "asked / wondered / inquired، ومفيش علامة استفهام في الآخر."
+    }
+   ],
+   "table": {
+    "head": [
+     "نوع السؤال",
+     "مباشر",
+     "منقول"
+    ],
+    "rows": [
+     [
+      "Yes/No",
+      "Do you want to go?",
+      "She asked if I wanted to go."
+     ],
+     [
+      "Wh-",
+      "Where did you stay?",
+      "He asked where I had stayed."
+     ],
+     [
+      "can",
+      "Can we meet earlier?",
+      "They asked if they could meet earlier."
+     ],
+     [
+      "past",
+      "Why didn't you come?",
+      "She asked why I hadn't come."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "e": "\"Have you been to that new restaurant?\" he asked.",
+     "a": "He asked whether I had been to that new restaurant."
+    },
+    {
+     "e": "\"How long will you be in town?\" he asked.",
+     "a": "He asked how long I would be in town."
+    },
+    {
+     "e": "\"When are you free next week?\" my friend asked.",
+     "a": "My friend asked when I was free the following week."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "She asked do I want to go shopping.",
+     "r": "She asked if I wanted to go shopping.",
+     "n": "شيل do وحوّل الزمن، وحط if."
+    },
+    {
+     "w": "He asked me where did I want to eat.",
+     "r": "He asked me where I wanted to eat.",
+     "n": "مفيش قلب ولا did بعد النقل."
+    },
+    {
+     "w": "They asked can we meet earlier.",
+     "r": "They asked if they could meet earlier.",
+     "n": "can → could، وضمير we → they."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "Online Review",
+   "purpose": "مراجعة قصيرة (٦٠–٨٠ كلمة) بتقييم بالنجوم لمطعم أو فيلم أو منتج.",
+   "steps": [
+    {
+     "h": "مقدمة ورأي عام",
+     "p": "إيه الحاجة + انطباعك في سطر."
+    },
+    {
+     "h": "تفاصيل",
+     "p": "الأكل أو الحبكة أو الخدمة أو السعر، بصفات محددة."
+    },
+    {
+     "h": "إيجابيات وسلبيات",
+     "p": "The best thing about… was… / It was a bit disappointing because…"
+    },
+    {
+     "h": "خاتمة وتوصية",
+     "p": "I'd recommend it to… / I wouldn't recommend it if…"
+    }
+   ],
+   "phrases": [
+    "I really enjoyed…",
+    "The best thing about… was…",
+    "On the one hand,…",
+    "Although it was interesting, I thought…",
+    "It was a bit disappointing because…",
+    "I wouldn't recommend it to…"
+   ],
+   "sample": "★★★★☆ The Olive Tree, Giza. I really enjoyed the food here; the pasta was hot and full of flavour. The best thing about the evening was the atmosphere, warm and quiet. However, the service was slow, and we waited half an hour for our drinks. Overall, I'd recommend it for a quick dinner, but not for a special occasion."
+  },
+  {
+   "title": "Essay: Being Sociable",
+   "purpose": "مقال ١٨٠–٢٠٠ كلمة عن أهمية إن الإنسان يكون اجتماعي، باستخدام كلمات الوحدة.",
+   "steps": [
+    {
+     "h": "مقدمة",
+     "p": "فكرة عامة + رأيك."
+    },
+    {
+     "h": "سبب أول",
+     "p": "صحة نفسية: تقليل التوتر والقلق."
+    },
+    {
+     "h": "سبب تاني",
+     "p": "مهارات: تواصل، تعاطف، تسوية."
+    },
+    {
+     "h": "خاتمة",
+     "p": "لخّص + جملة حاسمة."
+    }
+   ],
+   "phrases": [
+    "Socializing is not a luxury…",
+    "Regular interaction helps…",
+    "It also teaches us…",
+    "In conclusion,…"
+   ],
+   "sample": "Socializing is not a luxury; it is part of staying healthy. Regular interaction with friends lowers stress and anxiety, and it strengthens the immune system. It also teaches us skills that no app can teach: how to listen, how to compromise, and how to read other people's feelings. Of course, time is short and schedules are packed, but one honest hour with a close friend is worth more than a hundred messages. In conclusion, being sociable is not about having many friends; it is about keeping the few who matter."
+  }
+ ],
+ "content": [
+  {
+   "h": "قراءة ١ — An Embarrassing Moment",
+   "p": "قصة موقف محرج: الكاتب بيقلب مشروب على فستان صاحبته في عشاء احتفال بترقية، وإحساسه بالإحراج، ووقفة الصديقة الحقيقية جنبه."
+  },
+  {
+   "h": "قراءة ٢ — Why Hanging Out Matters",
+   "p": "فوايد التواصل: هرمونات السعادة، مناعة أقوى، عمر أطول، مهارات اجتماعية، وتحديات الوقت والتقنية وتغيّر دايرة الأصدقاء."
+  },
+  {
+   "h": "استماع ١ — The Power of Socializing",
+   "p": "نص عن فوايد التواصل: صحة نفسية وجسدية، والفرق بين صداقات سطحية وقريبة، ودعوة لقبول الدعوات الاجتماعية."
+  },
+  {
+   "h": "استماع ٢ — A Beautiful Day with Friends",
+   "p": "يوم لصديقة اسمها Hend مع أصحابها: مكان، أكل، ألعاب، صور، ونهاية اليوم."
+  },
+  {
+   "h": "مواقف وتحدث",
+   "p": "دعوات: Would you like to…? / Yes, I'd love to. / I'm sorry, I can't. Thanks, but maybe another time. وRole-play إقناع شخص مش مقتنع بالخروج."
+  },
+  {
+   "h": "تمارين الوحدة",
+   "p": "مرادفات وأضداد، مطابقة مفردات، أكمل بالكلمة، تحويل أسئلة لكلام منقول، وتصحيح أخطاء."
+  }
+ ],
+ "keyPoints": [
+  "نقل الأسئلة: if/whether للـYes-No، وأداة الاستفهام للـWh-، وبدون قلب أو علامة استفهام.",
+  "الزمن بيرجع خطوة في النقل: do → did، did → had + p.p.",
+  "المراجعة: مقدمة ورأي، تفاصيل، إيجابيات وسلبيات، توصية.",
+  "التواصل بيقلل التوتر وبيقوّي المناعة، والجودة أهم من الكمية.",
+  "تعبيرات: hit the town، stand by your side، in thin and thick."
+ ],
+ "quiz": [
+  {
+   "q": "إزاي تنقل سؤال Yes/No؟",
+   "a": "asked + if/whether + جملة بترتيب خبري وزمن أقدم."
+  },
+  {
+   "q": "إيه الغلطة في He asked me where did I want to eat؟",
+   "a": "استخدام did وقلب الترتيب؛ الصح: where I wanted to eat."
+  },
+  {
+   "q": "إيه أجزاء المراجعة (Review)؟",
+   "a": "مقدمة ورأي عام، تفاصيل، إيجابيات وسلبيات، خاتمة وتوصية."
+  },
+  {
+   "q": "إيه فوايد التواصل الاجتماعي؟",
+   "a": "تقليل التوتر والقلق، مناعة أقوى، ومهارات تواصل وتعاطف."
+  },
+  {
+   "q": "إيه معنى hit the town؟",
+   "a": "تخرج وتنبسط في المدينة."
+  }
+ ],
+ "exam": [
+  {
+   "q": "She asked me where ......... to eat.",
+   "o": [
+    "I wanted",
+    "did I want",
+    "do you want",
+    "I want"
+   ],
+   "a": 0,
+   "why": "بعد النقل ترتيب خبري وزمن أقدم: I wanted.",
+   "owhy": [
+    "",
+    "did I want فيها قلب وسؤال.",
+    "do you want ضمير وزمن غلط.",
+    "I want مضارع، والنقل بيحتاج ماضي."
+   ]
+  },
+  {
+   "q": "She asked ......... to go hiking.",
+   "o": [
+    "if I wanted",
+    "if I want",
+    "do I want",
+    "if do I want"
+   ],
+   "a": 0,
+   "why": "سؤال Yes/No منقول: if + فاعل + فعل في الماضي.",
+   "owhy": [
+    "",
+    "if I want زمن حاضر.",
+    "do I want شكل سؤال مش نقل.",
+    "if do I want فيها do زيادة."
+   ]
+  },
+  {
+   "q": "They asked if ......... meet earlier.",
+   "o": [
+    "they could",
+    "could they",
+    "they can",
+    "can they"
+   ],
+   "a": 0,
+   "why": "can → could، وترتيب خبري.",
+   "owhy": [
+    "",
+    "could they فيها قلب.",
+    "they can زمن مش منقول.",
+    "can they سؤال مباشر."
+   ]
+  },
+  {
+   "q": "She asked me why ......... to the party.",
+   "o": [
+    "I hadn't come",
+    "I haven't come",
+    "I didn't come",
+    "didn't I come"
+   ],
+   "a": 0,
+   "why": "past → past perfect في النقل: hadn't come.",
+   "owhy": [
+    "",
+    "present perfect مش خطوة لورا كفاية.",
+    "past simple مش التحويل الكامل.",
+    "didn't I come شكل سؤال."
+   ]
+  },
+  {
+   "q": "\"Have you been to that restaurant?\" He asked ......... .",
+   "o": [
+    "whether I had been to that restaurant",
+    "whether I have been to that restaurant",
+    "if had I been to that restaurant",
+    "that I had been to that restaurant"
+   ],
+   "a": 0,
+   "why": "whether + ترتيب خبري + present perfect → past perfect.",
+   "owhy": [
+    "",
+    "زمن حاضر مش منقول.",
+    "if had I فيها قلب.",
+    "that مش بتستخدم لسؤال Yes/No."
+   ]
+  },
+  {
+   "q": "\"How long will you be in town?\" He asked how long ......... in town.",
+   "o": [
+    "I would be",
+    "I will be",
+    "would I be",
+    "will I be"
+   ],
+   "a": 0,
+   "why": "will → would، وترتيب خبري.",
+   "owhy": [
+    "",
+    "will مش منقول.",
+    "would I be فيها قلب.",
+    "will I be سؤال مباشر."
+   ]
+  },
+  {
+   "q": "\"When are you free next week?\" My friend asked when I was free ......... .",
+   "o": [
+    "the following week",
+    "next week",
+    "last week",
+    "that week next"
+   ],
+   "a": 0,
+   "why": "next week → the following week في النقل.",
+   "owhy": [
+    "",
+    "next week لسه بصيغة المباشر.",
+    "last week عكس المعنى.",
+    "تركيب غلط."
+   ]
+  },
+  {
+   "q": "\"Why can't you come?\" She asked ......... .",
+   "o": [
+    "why I couldn't come",
+    "why can't I come",
+    "why couldn't I come",
+    "why I can't come"
+   ],
+   "a": 0,
+   "why": "can't → couldn't، وترتيب خبري.",
+   "owhy": [
+    "",
+    "لسه بصيغة السؤال المباشر.",
+    "فيها قلب.",
+    "can't مش منقول."
+   ]
+  },
+  {
+   "q": "The manager congratulated Yara on her ......... to team leader.",
+   "o": [
+    "promotion",
+    "disaster",
+    "anxiety",
+    "empathy"
+   ],
+   "a": 0,
+   "why": "promotion = ترقية.",
+   "owhy": [
+    "",
+    "disaster = كارثة.",
+    "anxiety = قلق.",
+    "empathy = تعاطف."
+   ]
+  },
+  {
+   "q": "The lecture was so ......... that several students fell asleep.",
+   "o": [
+    "dull",
+    "glamorous",
+    "mortifying",
+    "sociable"
+   ],
+   "a": 0,
+   "why": "dull = ممل، وهو سبب النوم.",
+   "owhy": [
+    "",
+    "glamorous = ساحر.",
+    "mortifying = محرج.",
+    "sociable = اجتماعي."
+   ]
+  },
+  {
+   "q": "I felt ......... after spilling juice on my friend's white dress.",
+   "o": [
+    "mortified",
+    "dull",
+    "unaware",
+    "packed"
+   ],
+   "a": 0,
+   "why": "mortified = محرج جدًا، وهي إحساس الشخص.",
+   "owhy": [
+    "",
+    "dull = ممل.",
+    "unaware = مش واخد باله.",
+    "packed = مزدحم."
+   ]
+  },
+  {
+   "q": "Doctors recommend regular exercise to ......... good health.",
+   "o": [
+    "maintain",
+    "strengthen",
+    "destroy",
+    "pack"
+   ],
+   "a": 0,
+   "why": "maintain good health = يحافظ على الصحة.",
+   "owhy": [
+    "",
+    "strengthen = يقوّي، وهو مش التعبير المستخدم مع good health في التمرين.",
+    "destroy = يدمّر.",
+    "pack = يحزم."
+   ]
+  },
+  {
+   "q": "Before the exam, many students suffer from ......... .",
+   "o": [
+    "anxiety",
+    "entertainment",
+    "promotion",
+    "interaction"
+   ],
+   "a": 0,
+   "why": "anxiety = قلق، وهو المناسب قبل الامتحان.",
+   "owhy": [
+    "",
+    "entertainment = ترفيه.",
+    "promotion = ترقية.",
+    "interaction = تفاعل."
+   ]
+  },
+  {
+   "q": "Some people prefer online chats, but they cannot replace face-to-face ......... .",
+   "o": [
+    "interaction",
+    "depression",
+    "compromise",
+    "hormones"
+   ],
+   "a": 0,
+   "why": "interaction = تفاعل، و face-to-face interaction تعبير ثابت.",
+   "owhy": [
+    "",
+    "depression = اكتئاب.",
+    "compromise = تسوية.",
+    "hormones = هرمونات."
+   ]
+  },
+  {
+   "q": "We decided to ......... and celebrate her success.",
+   "o": [
+    "hit the town",
+    "hit the road",
+    "take the heat",
+    "face the music"
+   ],
+   "a": 0,
+   "why": "hit the town = تخرج وتنبسط في المدينة.",
+   "owhy": [
+    "",
+    "hit the road = تسافر.",
+    "take the heat = تتحمل النقد.",
+    "face the music = تواجه النتائج."
+   ]
+  }
+ ]
+}

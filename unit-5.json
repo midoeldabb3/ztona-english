@@ -1,0 +1,751 @@
+{
+ "id": 5,
+ "label": "الوحدة الخامسة",
+ "title": "From Muscles to Mindset",
+ "titleAr": "من العضلات للعقلية",
+ "part": "الترم الأول",
+ "source": "منهج إنجليزي الصف الثالث الثانوي ٢٠٢٥/٢٠٢٦ — الوحدة ٥ (صفحات ٦٨–٨١)",
+ "tagline": "سوق العمل من العمل البدني للمهارات والذكاء الاصطناعي، والسببية have/get، والسرد.",
+ "examMinutes": 15,
+ "ztona": [
+  {
+   "t": "الوحدة بتوصّف تحوّل الشغل: من قوة الجسم في الزراعة والصناعة والبناء، لمهارات عقلية زي التفكير النقدي والتواصل والذكاء العاطفي، ومعاها إلمام رقمي ومرونة.",
+   "why": "الجملة المحورية: الآلات عملت المهام المتكررة، فالإنسان بقى مطلوب منه اللي الآلة مش بتقدر عليه. أي سؤال عن «إيه المهارات المطلوبة» بيرجع للفكرة دي.",
+   "ex": {
+    "q": "ليه الشركات بتدّي المهام المتكررة للآلات؟",
+    "steps": [
+     "دور على repetitive في النص.",
+     "السبب: الآلة بتعملها من غير تعب ولا ملل.",
+     "النتيجة: الموظف بيتفضّى لمهام محتاجة حكم وإبداع."
+    ],
+    "a": "عشان الموظفين يركّزوا على المهام اللي محتاجة إبداع وحكم"
+   },
+   "ask": "اشرح بكلامك معنى growth mindset.",
+   "ans": "إنك تشوف قدراتك قابلة للتطوير بالتعلم والمحاولة، مش ثابتة ومحدودة من الأول."
+  },
+  {
+   "t": "التعبيرات المهنية في الوحدة: stay ahead of the curve (تفضل متقدم)، think outside the box (تفكر بشكل مبتكر)، climb the career ladder (تترقى).",
+   "why": "التعبيرات دي بتيجي في أسئلة المفردات بمواقف شغل، فمعناها الوظيفي أهم من ترجمتها الحرفية.",
+   "ex": {
+    "q": "Employees who ......... are the first to learn new tools.",
+    "steps": [
+     "السياق: تعلم أدوات جديدة قبل غيرهم.",
+     "المعنى المطلوب: متقدم على الآخرين.",
+     "الإجابة: stay ahead of the curve."
+    ],
+    "a": "stay ahead of the curve"
+   },
+   "ask": "استخدم think outside the box في جملة عن مشروع مدرسي.",
+   "ans": "Our team had no budget, so we had to think outside the box and use free tools."
+  },
+  {
+   "t": "السببية (Causative): لما حد تاني يعمل لك الشغلة، استخدم have/get. ولو إنت اللي عملتها، متستخدمهمش.",
+   "why": "الفرق بين «أنا صلّحت العربية» و«وديتها لميكانيكي يصلّحها» هو الفرق بين past simple وcausative، والامتحان بيسأل عليه كتير.",
+   "ex": {
+    "q": "A mechanic fixed my car. (rewrite with causative)",
+    "steps": [
+     "مش أنا اللي صلّحت.",
+     "المفعول my car يبقى بعد have.",
+     "النتيجة: I had my car fixed."
+    ],
+    "a": "I had my car fixed."
+   },
+   "ask": "إيه الفرق بين had my car fixed وhad a mechanic fix my car؟",
+   "ans": "الاتنين سببية، الأولى مجهول (الشغل نفسه هو المهم)، والتانية بتذكر اللي عمل الشغل."
+  },
+  {
+   "t": "have + شخص + مصدر، و get + شخص + to + مصدر. الغلطة الأشهر: إضافة to بعد have أو إضافتها للفعل التاني مع get.",
+   "why": "الشكلين مختلفين في حرف واحد، والسؤال بيعتمد على معرفتك بالفرق: I had him fix it / I got him to fix it.",
+   "ex": {
+    "q": "She got her brother ......... her with the project. (help / to help)",
+    "steps": [
+     "get + شخص + to + مصدر.",
+     "الإجابة: to help."
+    ],
+    "a": "to help"
+   },
+   "ask": "اكتب جملتين: واحدة بـhave والثانية بـget عن نفس الموقف.",
+   "ans": "I had the technician check the printer. / I got the technician to check the printer."
+  },
+  {
+   "t": "أفعال قريبة: make + شخص + مصدر (إجبار)، let + شخص + مصدر (سماح)، allow + شخص + to + مصدر (سماح).",
+   "why": "make و let من غير to، لكن allow بـto. القاعدة دي بتيجي في أسئلة التصحيح.",
+   "ex": {
+    "q": "Mr. Nasser sometimes ......... Asmaa go for walks. (lets / allows)",
+    "steps": [
+     "بعدها go بدون to.",
+     "يبقى lets.",
+     "لو allow كانت هتبقى allows Asmaa to go."
+    ],
+    "a": "lets"
+   },
+   "ask": "حوّل: My mother makes me tidy my room. (باستخدام allow)",
+   "ans": "My mother doesn't allow me to leave my room untidy. (أو: doesn't allow me to skip tidying)"
+  },
+  {
+   "t": "قصة الوحدة: مهندس بيحاول يسجّل حكايات ست كبيرة بجهاز تحليل، بيلاقي الجهاز بينسخ الكلام لكن مش قادر يستعيد الشغف والإحساس.",
+   "why": "الفكرة اللي بيتسأل عنها: التقنية بتقلّد الشكل، ومش بتقلّد الإحساس. عشان كده التواصل الإنساني مش قابل للاستبدال.",
+   "ex": {
+    "q": "إيه اللي اكتشفه د. سامي في الآخر؟",
+    "steps": [
+     "الجهاز جمع metaphors وplot twists وemotions.",
+     "لكنه فاته رد فعل الأطفال الحقيقي.",
+     "الخلاصة: We can copy the words, but we can't restore the passion."
+    ],
+    "a": "إن الآلة بتنسخ الكلام بس مش الشغف"
+   },
+   "ask": "إيه اللي بيميّز الحكاية اللي بتحكيها عن أي نص جاهز؟",
+   "ans": "الإحساس والتجربة الشخصية ورد فعل الناس وقت الحكاية."
+  }
+ ],
+ "vocab": [
+  {
+   "w": "repetitive",
+   "type": "adj.",
+   "ar": "متكرر / رتيب",
+   "tag": 2,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "construction",
+   "type": "n.",
+   "ar": "بناء وتشييد",
+   "tag": 2,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "mindset",
+   "type": "n.",
+   "ar": "طريقة تفكير / عقلية",
+   "tag": 1,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "collaboration",
+   "type": "n.",
+   "ar": "تعاون",
+   "tag": 1,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "digital literacy",
+   "type": "n.",
+   "ar": "إلمام رقمي",
+   "tag": 1,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "human insight",
+   "type": "n.",
+   "ar": "بصيرة وفهم إنساني",
+   "tag": 1,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "emotional intelligence",
+   "type": "n.",
+   "ar": "ذكاء عاطفي",
+   "tag": 1,
+   "src": "درس ٢ · ص ٧٣"
+  },
+  {
+   "w": "flexibility",
+   "type": "n.",
+   "ar": "مرونة وتكيّف",
+   "tag": 1,
+   "src": "درس ٢ · ص ٧٣"
+  },
+  {
+   "w": "soft skills",
+   "type": "n.",
+   "ar": "مهارات شخصية",
+   "tag": 0,
+   "src": "درس ١ · ص ٦٩"
+  },
+  {
+   "w": "digital transformation",
+   "type": "n.",
+   "ar": "التحول الرقمي",
+   "tag": 0,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "judgment",
+   "type": "n.",
+   "ar": "حكم وتقييم",
+   "tag": 0,
+   "src": "درس ١ · ص ٦٩"
+  },
+  {
+   "w": "employable",
+   "type": "adj.",
+   "ar": "قابل للتوظيف",
+   "tag": 0,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "stay ahead of the curve",
+   "type": "idiom",
+   "ar": "تفضل متقدم على غيرك",
+   "tag": 0,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "think outside the box",
+   "type": "idiom",
+   "ar": "تفكر بشكل مبتكر",
+   "tag": 0,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "climb the career ladder",
+   "type": "idiom",
+   "ar": "تترقى في شغلك",
+   "tag": 0,
+   "src": "درس ١ · ص ٧٠"
+  },
+  {
+   "w": "warmth",
+   "type": "n.",
+   "ar": "دفء إنساني",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "advanced",
+   "type": "adj.",
+   "ar": "متقدّم",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "capture",
+   "type": "v.",
+   "ar": "يلتقط ويسجّل",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "emotion",
+   "type": "n.",
+   "ar": "مشاعر",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "curious",
+   "type": "adj.",
+   "ar": "فضولي",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "magic",
+   "type": "n.",
+   "ar": "سحر",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "lonely",
+   "type": "adj.",
+   "ar": "وحيد",
+   "tag": 1,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "metaphor",
+   "type": "n.",
+   "ar": "استعارة",
+   "tag": 0,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "plot twist",
+   "type": "n.",
+   "ar": "تحوّل مفاجئ في الأحداث",
+   "tag": 0,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "restore",
+   "type": "v.",
+   "ar": "يستعيد",
+   "tag": 0,
+   "src": "درس ٤ · ص ٧٨"
+  },
+  {
+   "w": "future-proof",
+   "type": "adj.",
+   "ar": "محصّن ضد تغيّرات المستقبل",
+   "tag": 0,
+   "src": "درس ٤ · ص ٧٧"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Causative: have / get",
+   "sub": "السببية · تجعل حد تاني يعمل الشغلة",
+   "point": "لما حد تاني يعمل لك الشغلة استخدم have/get، ولو إنت عملتها بنفسك متستخدمهمش.",
+   "rules": [
+    {
+     "h": "مع الشخص",
+     "form": "have + person + مصدر",
+     "p": "I had a mechanic repair my car yesterday."
+    },
+    {
+     "h": "مع الشخص (get)",
+     "form": "get + person + to + مصدر",
+     "p": "I got a mechanic to repair my car yesterday."
+    },
+    {
+     "h": "المجهول",
+     "form": "have/get + object + p.p.",
+     "p": "I had my car fixed. / She is getting her eyes checked now."
+    },
+    {
+     "h": "أفعال قريبة",
+     "p": "make + شخص + مصدر (إجبار)، let + شخص + مصدر (سماح)، allow + شخص + to + مصدر."
+    }
+   ],
+   "table": {
+    "head": [
+     "المعنى",
+     "الشكل",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "حد يعمل الشغلة",
+      "have + person + inf",
+      "I had him check it."
+     ],
+     [
+      "حد يعمل الشغلة (get)",
+      "get + person + to inf",
+      "I got him to check it."
+     ],
+     [
+      "الشغلة نفسها",
+      "have/get + object + p.p.",
+      "I had it checked."
+     ],
+     [
+      "إجبار",
+      "make + person + inf",
+      "She made me tidy it."
+     ],
+     [
+      "سماح",
+      "let / allow",
+      "He let me go. / He allowed me to go."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "e": "We are having our website designed.",
+     "a": "موقعنا بيتصمم عند حد تاني."
+    },
+    {
+     "e": "I will have the dentist check my teeth tomorrow.",
+     "a": "شخص + مصدر، بدون to."
+    },
+    {
+     "e": "They got the carpets cleaned.",
+     "a": "الشغلة نفسها (مجهول) بعد get."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "I had the electrician fixes the lights.",
+     "r": "I had the electrician fix the lights.",
+     "n": "بعد have + شخص بنستخدم المصدر بدون s."
+    },
+    {
+     "w": "She got her laptop repair.",
+     "r": "She got her laptop repaired.",
+     "n": "لما الشغلة هي المفعول بنستخدم p.p."
+    },
+    {
+     "w": "We will have the gardener to water the plants.",
+     "r": "We will have the gardener water the plants.",
+     "n": "have مش بتاخد to، لكن get بتاخد."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "Narrative Story",
+   "purpose": "قصة سردية ١٨٠–٢٠٠ كلمة: «يومي في سنة ٢٠٥٠».",
+   "steps": [
+    {
+     "h": "شخصيات ومكان وزمان",
+     "p": "مين، فين، وإمتى."
+    },
+    {
+     "h": "حبكة",
+     "p": "بداية ووسط ونهاية، ومشكلة صغيرة وحلها."
+    },
+    {
+     "h": "وجهة نظر",
+     "p": "أول شخص (I) أو تالت شخص، وثبّت عليها."
+    },
+    {
+     "h": "حوار ووصف",
+     "p": "جملة حوار أو اتنين، ووصف حسّي قصير."
+    },
+    {
+     "h": "درس أو إحساس",
+     "p": "إيه اللي اتغير فيك في الآخر."
+    }
+   ],
+   "phrases": [
+    "I wake up to…",
+    "Everything is easier, but…",
+    "Sometimes I wonder if…",
+    "I miss the feeling of…",
+    "By the end of the day, I realise…"
+   ],
+   "sample": "I wake up in 2050, not to an alarm, but to a soft voice from my assistant, Noor. She tells me the weather and plans my day while the kitchen robot makes breakfast. At school we wear smart glasses and lessons appear in 3D. Noor helps me with homework, but she never gives me the answer; she asks questions instead. Everything is faster now, and I finish more work than my parents did. Still, sometimes I switch her off, cook something badly, and read a paper book. Technology helps me a lot, but I don't want to forget how to think alone."
+  },
+  {
+   "title": "Grammar in Writing",
+   "purpose": "استخدام السببية في جمل من حياتك اليومية.",
+   "steps": [
+    {
+     "h": "اختار خدمة",
+     "p": "حاجة بتعملها عند حد تاني: تصليح، خياطة، صيانة."
+    },
+    {
+     "h": "اكتب بالشكلين",
+     "p": "جملة بـhave + شخص + مصدر، وجملة بـhave + شيء + p.p."
+    },
+    {
+     "h": "أضف وقت",
+     "p": "yesterday / last week / tomorrow."
+    }
+   ],
+   "phrases": [
+    "I had the technician check…",
+    "I got my hair cut…",
+    "She had her dress made…",
+    "We are having the room painted…"
+   ],
+   "sample": "Last week I had the technician check my laptop because it kept shutting down. He cleaned the fan and changed the battery. I also got my bike repaired at the shop near school, and I am having my room painted next Friday."
+  }
+ ],
+ "content": [
+  {
+   "h": "قراءة ١ — Discover Your Future",
+   "p": "التحول من العمل البدني للمهارات: الآلات عملت المهام المتكررة، والشركات بتدرّب الموظفين على المهارات الشخصية والإلمام الرقمي والمرونة."
+  },
+  {
+   "h": "قراءة ٢ — The Power of Human Connection",
+   "p": "قصة سنة ٢٠٤٥: مهندس بيسجّل حكايات ست كبيرة بجهاز تحليل، والجهاز بينسخ الكلام ويفوته الشغف."
+  },
+  {
+   "h": "استماع ١ — Skills for the Future",
+   "p": "مهارات المستقبل: التعلم المستمر، الذكاء العاطفي، الوظايف اللي بتكبر زي الطاقة النظيفة، وتأثير التقنية على طريقة الشغل."
+  },
+  {
+   "h": "استماع ٢ — The Rapid Change in Technology",
+   "p": "الهواتف بقت كمبيوترات صغيرة، الروبوتات بتشتغل من غير راحة، ومخاطر التقنية لو استخدمت غلط."
+  },
+  {
+   "h": "مواقف وتحدث",
+   "p": "مناظرة: هل الذكاء الاصطناعي بيخلق وظايف أكتر مما يشيل؟ ونشاط تخيّل ٢٠٣٠ واختيار ٣ مهارات، وThink–Pair–Share عن آلات ضد بشر."
+  },
+  {
+   "h": "تدريب قواعد",
+   "p": "أسئلة على السببية في أزمنة مختلفة، وتصحيح أخطاء، وتحويل جمل من المعلوم للسببي."
+  }
+ ],
+ "keyPoints": [
+  "have + شخص + مصدر، get + شخص + to + مصدر.",
+  "have/get + شيء + p.p. لما الشغلة نفسها هي المهم.",
+  "make وlet بدون to، وallow بـto.",
+  "المهارات المطلوبة: تفكير نقدي، تواصل، ذكاء عاطفي، إلمام رقمي، مرونة.",
+  "التقنية بتنسخ الشكل مش الإحساس، فالتواصل الإنساني مش بديل."
+ ],
+ "quiz": [
+  {
+   "q": "إيه الفرق بين have + شخص + مصدر وget + شخص + to + مصدر؟",
+   "a": "المعنى واحد، لكن have بدون to وget بـto."
+  },
+  {
+   "q": "إمتى نستخدم have + شيء + p.p.؟",
+   "a": "لما الشغل نفسه هو المهم مش اللي عمله."
+  },
+  {
+   "q": "إيه الفرق بين make وallow؟",
+   "a": "make إجبار وبدون to، وallow سماح وبـto."
+  },
+  {
+   "q": "إيه معنى stay ahead of the curve؟",
+   "a": "تفضل متقدم على غيرك وتواكب الجديد."
+  },
+  {
+   "q": "إيه الرسالة الأساسية من قصة أمينة والجهاز؟",
+   "a": "الآلة بتقلّد الكلام لكن مش الإحساس، والشغف إنساني."
+  }
+ ],
+ "exam": [
+  {
+   "q": "I had the mechanic ......... my brakes yesterday.",
+   "o": [
+    "fix",
+    "fixed",
+    "to fix",
+    "fixing"
+   ],
+   "a": 0,
+   "why": "have + شخص + مصدر بدون to.",
+   "owhy": [
+    "",
+    "fixed بعد have + شخص غلط.",
+    "to fix بعد have غلط.",
+    "fixing مش مصدر."
+   ]
+  },
+  {
+   "q": "She got her brother ......... her with her project.",
+   "o": [
+    "to help",
+    "help",
+    "helped",
+    "helping"
+   ],
+   "a": 0,
+   "why": "get + شخص + to + مصدر.",
+   "owhy": [
+    "",
+    "help من غير to بعد get غلط.",
+    "helped مش الشكل المطلوب.",
+    "helping غلط بعد get + شخص."
+   ]
+  },
+  {
+   "q": "We get the carpets ......... every three months.",
+   "o": [
+    "cleaned",
+    "clean",
+    "to clean",
+    "cleaning"
+   ],
+   "a": 0,
+   "why": "الشيء (السجاد) هو المفعول ⇒ get + object + p.p.",
+   "owhy": [
+    "",
+    "clean من غير p.p. غلط.",
+    "to clean مش الشكل الصح مع الشيء.",
+    "cleaning غلط هنا."
+   ]
+  },
+  {
+   "q": "They got the teacher ......... the instructions again.",
+   "o": [
+    "to explain",
+    "explain",
+    "explained",
+    "explaining"
+   ],
+   "a": 0,
+   "why": "get + شخص + to + مصدر.",
+   "owhy": [
+    "",
+    "explain بدون to بعد get غلط.",
+    "explained غلط.",
+    "explaining غلط."
+   ]
+  },
+  {
+   "q": "He had his phone ......... at the service center.",
+   "o": [
+    "repaired",
+    "repair",
+    "to repair",
+    "repairing"
+   ],
+   "a": 0,
+   "why": "الهاتف هو اللي اتصّلح ⇒ have + object + p.p.",
+   "owhy": [
+    "",
+    "repair من غير p.p. غلط.",
+    "to repair غلط.",
+    "repairing غلط."
+   ]
+  },
+  {
+   "q": "I had the electrician ......... the lights yesterday.",
+   "o": [
+    "fix",
+    "fixes",
+    "fixed",
+    "to fix"
+   ],
+   "a": 0,
+   "why": "have + شخص + مصدر بدون s وبدون to.",
+   "owhy": [
+    "",
+    "fixes فيه تصريف زايد.",
+    "fixed غلط بعد الفاعل.",
+    "to fix غلط بعد have."
+   ]
+  },
+  {
+   "q": "My mother makes me ......... my room every Friday.",
+   "o": [
+    "tidy",
+    "to tidy",
+    "tidied",
+    "tidying"
+   ],
+   "a": 0,
+   "why": "make + شخص + مصدر بدون to.",
+   "owhy": [
+    "",
+    "to tidy غلط بعد make.",
+    "tidied ماضي.",
+    "tidying غلط."
+   ]
+  },
+  {
+   "q": "Mr. Nasser sometimes ......... Asmaa go for walks.",
+   "o": [
+    "lets",
+    "allows",
+    "makes",
+    "gets"
+   ],
+   "a": 0,
+   "why": "بعدها go بدون to ⇒ lets.",
+   "owhy": [
+    "",
+    "allow بياخد to: allows Asmaa to go.",
+    "makes فيها إجبار، والمعنى هنا سماح.",
+    "gets بتاخد to + مصدر."
+   ]
+  },
+  {
+   "q": "Today, many companies ......... repetitive tasks done by machines.",
+   "o": [
+    "have",
+    "make",
+    "let",
+    "allow"
+   ],
+   "a": 0,
+   "why": "have + object + p.p. = يرتّب إن الشغلة تتعمل.",
+   "owhy": [
+    "",
+    "make مش الشكل الصح مع p.p. هنا.",
+    "let للسماح.",
+    "allow بـto."
+   ]
+  },
+  {
+   "q": "A friend is designing our website. We are ......... .",
+   "o": [
+    "having our website designed",
+    "getting our website designing",
+    "having a friend designing our website",
+    "get our website designed"
+   ],
+   "a": 0,
+   "why": "الشغل بيتم عند حد تاني ⇒ have + object + p.p. في المضارع المستمر.",
+   "owhy": [
+    "",
+    "getting + designing شكل غلط.",
+    "تركيب زايد مش قياسي.",
+    "get بدون ing بعد are غلط."
+   ]
+  },
+  {
+   "q": "The factory replaced physical effort with ......... machines.",
+   "o": [
+    "automated",
+    "repetitive",
+    "flexible",
+    "lonely"
+   ],
+   "a": 0,
+   "why": "automated = مؤتمت، وهي اللي حلت محل المجهود البدني.",
+   "owhy": [
+    "",
+    "repetitive وصف للمهمة مش للآلة.",
+    "flexible = مرن.",
+    "lonely = وحيد."
+   ]
+  },
+  {
+   "q": "Workers who want to ......... should keep learning new tools.",
+   "o": [
+    "stay ahead of the curve",
+    "climb the career ladder",
+    "think outside the box",
+    "take the heat"
+   ],
+   "a": 0,
+   "why": "stay ahead of the curve = تفضل متقدم على غيرك.",
+   "owhy": [
+    "",
+    "climb the career ladder = تترقى، والمعنى هنا أوسع من الترقية.",
+    "think outside the box = تفكر بشكل مبتكر.",
+    "take the heat = تتحمل النقد."
+   ]
+  },
+  {
+   "q": "Employers now look for ......... such as communication and critical thinking.",
+   "o": [
+    "soft skills",
+    "digital literacy",
+    "human insight",
+    "flexibility"
+   ],
+   "a": 0,
+   "why": "soft skills = المهارات الشخصية زي التواصل والتفكير النقدي.",
+   "owhy": [
+    "",
+    "digital literacy = مهارة رقمية.",
+    "human insight = بصيرة.",
+    "flexibility = مرونة، وهي جزء مش الاسم العام."
+   ]
+  },
+  {
+   "q": "She has a growth ......... ; she believes she can improve with practice.",
+   "o": [
+    "mindset",
+    "insight",
+    "literacy",
+    "judgment"
+   ],
+   "a": 0,
+   "why": "growth mindset = عقلية النمو.",
+   "owhy": [
+    "",
+    "insight = بصيرة.",
+    "literacy = إلمام.",
+    "judgment = حكم."
+   ]
+  },
+  {
+   "q": "Machines can copy the words, but they cannot ......... the passion.",
+   "o": [
+    "restore",
+    "capture",
+    "detect",
+    "thrive"
+   ],
+   "a": 0,
+   "why": "restore = يستعيد ويرجّع، وهي الجملة المحورية في قصة الوحدة.",
+   "owhy": [
+    "",
+    "capture = يلتقط، والجملة الأصلية بتقول restore.",
+    "detect = يكتشف.",
+    "thrive = يزدهر."
+   ]
+  }
+ ]
+}

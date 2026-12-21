@@ -57,10 +57,10 @@
    "title": "From Muscles to Mindset",
    "titleAr": "من العضلات للعقلية",
    "part": "الترم الأول",
-   "status": "soon",
+   "status": "ready",
    "file": "unit-5.json",
-   "words": 0,
-   "examCount": 0,
+   "words": 26,
+   "examCount": 15,
    "summary": "سوق العمل والمهارات والذكاء الاصطناعي، والسببية have/get، والسرد."
   },
   {
@@ -69,10 +69,10 @@
    "title": "Let's Hang Out!",
    "titleAr": "خلّينا نخرج",
    "part": "الترم الأول",
-   "status": "soon",
+   "status": "ready",
    "file": "unit-6.json",
-   "words": 0,
-   "examCount": 0,
+   "words": 32,
+   "examCount": 15,
    "summary": "التواصل الاجتماعي والصداقة، ونقل الأسئلة، وكتابة مراجعة (Review)."
   }
  ]
