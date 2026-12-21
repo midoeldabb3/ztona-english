@@ -1,0 +1,832 @@
+{
+ "id": 4,
+ "label": "الوحدة الرابعة",
+ "title": "Marine Life",
+ "titleAr": "الحياة البحرية",
+ "part": "الترم الأول",
+ "source": "منهج إنجليزي الصف الثالث الثانوي ٢٠٢٥/٢٠٢٦ — الوحدة ٤ (صفحات ٥٥–٦٧)",
+ "tagline": "الشعاب المرجانية والحيتان وأعماق البحر، والصفات والصفات المركبة، وكتابة قصة قصيرة.",
+ "examMinutes": 15,
+ "ztona": [
+  {
+   "t": "الشعاب المرجانية «مدينة تحت الماء»: بتنمو ببطء على آلاف السنين، لكنها هشة جدًا، والتلوث وتغير المناخ والصيد المدمّر بيهددها، ولما تسوء الظروف بتبيضّ (coral bleaching) وبتموت.",
+   "why": "الوحدة بتشرح التناقض ده: نظام غني بالحياة لكنه سهل الكسر. أسئلة القراءة بتسأل عن التهديدات وعن الحلول (تعليم + سياحة صديقة للبيئة).",
+   "ex": {
+    "q": "إيه اللي بيحصل للمرجان لما الظروف تسوء؟",
+    "steps": [
+     "دور على كلمة bleach في النص.",
+     "المعنى: بيفقد لونه وبيبقى بلا حياة.",
+     "الإجابة مش «بيكبر بسرعة»."
+    ],
+    "a": "بيفقد لونه وبيتحول لمكان بلا حياة (bleaching)"
+   },
+   "ask": "اشرح بكلامك ليه الشعاب المرجانية مهمة للإنسان مش بس للأسماك.",
+   "ans": "لأنها بتحمي السواحل من العواصف والتآكل، وبتدعم السياحة والصيد، يعني مصدر رزق لناس كتير."
+  },
+  {
+   "t": "الحيتان بتتعرض لأخطار من صنع الإنسان: تصادم السفن، شبكات الصيد اللي بتشبك فيها، التلوث الضوضائي اللي بيعطّل تواصلها، والتلوث البلاستيكي.",
+   "why": "نص الاستماع بيركّز على الأخطار دي، والعلماء بيستخدموا درونات غير تدخّلية (non-invasive) لدراستها من غير إزعاج.",
+   "ex": {
+    "q": "ليه العلماء بيستخدموا درونات في دراسة الحيتان؟",
+    "steps": [
+     "درون = طيارة مسيّرة من غير طيار.",
+     "الهدف: دراسة من غير إزعاج أو تدخل.",
+     "الإجابة: لأنها non-invasive."
+    ],
+    "a": "لأنها بتدرس الحيتان من غير إزعاج"
+   },
+   "ask": "اذكر خطرين من صنع الإنسان على الحيتان.",
+   "ans": "التصادم مع السفن، والتشابك في شبكات الصيد (وكمان التلوث الضوضائي)."
+  },
+  {
+   "t": "الصفات المنتهية بـ -ed بتوصف إحساس الشخص، والمنتهية بـ -ing بتوصف السبب: I'm bored (أنا زهقان) / The lesson is boring (الدرس ممل).",
+   "why": "الامتحان بيلعب على الفرق ده كتير، والقاعدة بسيطة: -ed للحالة الداخلية، -ing للصفة اللي في الشيء نفسه.",
+   "ex": {
+    "q": "The film was very ......... (bored / boring).",
+    "steps": [
+     "الفيلم هو اللي بيمل، مش هو اللي زهقان.",
+     "يبقى -ing.",
+     "الإجابة: boring."
+    ],
+    "a": "boring"
+   },
+   "ask": "اكتب جملتين: واحدة بـinterested وواحدة بـinteresting.",
+   "ans": "I'm interested in marine biology. / The documentary was interesting."
+  },
+  {
+   "t": "الصفة المركّبة بتتكتب بشرطة قبل الاسم، وبدون شرطة بعد الاسم: a well-known scientist / The scientist is well known.",
+   "why": "الشرطة بتقول للقارئ إن الكلمتين صفة واحدة. وفي الأرقام الاسم بيفضل مفرد: a three-hour meeting مش three-hours.",
+   "ex": {
+    "q": "The journey took ten hours. It was a ......... journey.",
+    "steps": [
+     "رقم + اسم مفرد + شرطة.",
+     "ten-hour.",
+     "الإجابة: ten-hour journey."
+    ],
+    "a": "ten-hour"
+   },
+   "ask": "حوّل: She has blue eyes.",
+   "ans": "She is a blue-eyed girl."
+  },
+  {
+   "t": "القصة القصيرة في الوحدة بثلاثة أجزاء: بداية (شخصيات ومكان ومشكلة)، وسط (أحداث وتوتر)، نهاية (حل ودرس).",
+   "why": "سؤال «إيه وظيفة البداية؟» إجابته دايمًا: تعرّف الشخصيات والمكان والموقف، مش تحل المشكلة.",
+   "ex": {
+    "q": "إيه وظيفة النهاية في القصة؟",
+    "steps": [
+     "النهاية بتحل المشكلة.",
+     "وبتوضح الدرس أو الإحساس النهائي.",
+     "مش بتقدّم شخصيات جديدة."
+    ],
+    "a": "تحل المشكلة وتوضح الدرس"
+   },
+   "ask": "اكتب أول سطرين لقصة بحرية بأسلوبك.",
+   "ans": "The tide was low, and the boat lay still on the wet sand. Nobody noticed the small figure walking towards the water."
+  }
+ ],
+ "vocab": [
+  {
+   "w": "fragile",
+   "type": "adj.",
+   "ar": "هش / سهل الكسر",
+   "tag": 2,
+   "src": "درس ١ · ص ٥٧"
+  },
+  {
+   "w": "vivid",
+   "type": "adj.",
+   "ar": "زاهي الألوان",
+   "tag": 2,
+   "src": "درس ١ · ص ٥٧"
+  },
+  {
+   "w": "erosion",
+   "type": "n.",
+   "ar": "تآكل",
+   "tag": 2,
+   "src": "درس ١ · ص ٥٧"
+  },
+  {
+   "w": "thrive",
+   "type": "v.",
+   "ar": "يزدهر وينمو",
+   "tag": 2,
+   "src": "درس ١ · ص ٥٧"
+  },
+  {
+   "w": "bleached",
+   "type": "adj.",
+   "ar": "فقد لونه (ابيضّ)",
+   "tag": 1,
+   "src": "درس ١ · ص ٥٧"
+  },
+  {
+   "w": "underestimate",
+   "type": "v.",
+   "ar": "يقلّل من قيمة شيء",
+   "tag": 2,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "coral reef",
+   "type": "n.",
+   "ar": "شعاب مرجانية",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "marine species",
+   "type": "n.",
+   "ar": "كائنات بحرية",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "ecosystem",
+   "type": "n.",
+   "ar": "نظام بيئي",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "shelter",
+   "type": "n.",
+   "ar": "مأوى وحماية",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "priceless",
+   "type": "adj.",
+   "ar": "ما لوش تمن",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "a stitch in time saves nine",
+   "type": "idiom",
+   "ar": "حل المشكلة بدري يوفّر عليك أكبر",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "a thing of the past",
+   "type": "idiom",
+   "ar": "انتهى زمنه",
+   "tag": 0,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "haunting",
+   "type": "adj.",
+   "ar": "مؤثر / عالق في الذهن",
+   "tag": 2,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "struggle",
+   "type": "v.",
+   "ar": "يكافح / يواجه صعوبة",
+   "tag": 2,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "disrupt",
+   "type": "v.",
+   "ar": "يعطّل / يقطع النظام",
+   "tag": 2,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "dedicated",
+   "type": "adj.",
+   "ar": "متفانٍ",
+   "tag": 2,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "non-invasive",
+   "type": "adj.",
+   "ar": "غير تدخّلي",
+   "tag": 2,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "hazardous",
+   "type": "adj.",
+   "ar": "خطير",
+   "tag": 1,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "entangled",
+   "type": "adj.",
+   "ar": "متشابك / متعلّق",
+   "tag": 1,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "magnificent",
+   "type": "adj.",
+   "ar": "رائع ومهيب",
+   "tag": 1,
+   "src": "درس ٢ · ص ٥٨"
+  },
+  {
+   "w": "drones",
+   "type": "n.",
+   "ar": "طائرات مسيّرة",
+   "tag": 0,
+   "src": "درس ٢ · ص ٥٩"
+  },
+  {
+   "w": "noise pollution",
+   "type": "n.",
+   "ar": "تلوث ضوضائي",
+   "tag": 0,
+   "src": "درس ٢ · ص ٥٩"
+  },
+  {
+   "w": "literally",
+   "type": "adv.",
+   "ar": "حرفيًا",
+   "tag": 2,
+   "src": "درس ٤ · ص ٦٤"
+  },
+  {
+   "w": "mind-blowing",
+   "type": "adj.",
+   "ar": "مذهل",
+   "tag": 2,
+   "src": "درس ٤ · ص ٦٤"
+  },
+  {
+   "w": "breathtaking",
+   "type": "adj.",
+   "ar": "خلّاب يحبس الأنفاس",
+   "tag": 2,
+   "src": "درس ١ · ص ٥٦"
+  },
+  {
+   "w": "awe-inspiring",
+   "type": "adj.",
+   "ar": "مهيب يبثّ الرهبة",
+   "tag": 1,
+   "src": "درس ٤ · ص ٦٣"
+  },
+  {
+   "w": "hatching",
+   "type": "n.",
+   "ar": "فقس البيض",
+   "tag": 1,
+   "src": "درس ٤ · ص ٦٣"
+  },
+  {
+   "w": "detect",
+   "type": "v.",
+   "ar": "يكتشف ويستشعر",
+   "tag": 1,
+   "src": "درس ٤ · ص ٦٤"
+  },
+  {
+   "w": "endangered",
+   "type": "adj.",
+   "ar": "مهدّد بالانقراض",
+   "tag": 1,
+   "src": "درس ٤ · ص ٦٤"
+  },
+  {
+   "w": "figuratively",
+   "type": "adv.",
+   "ar": "مجازيًا",
+   "tag": 1,
+   "src": "درس ٤ · ص ٦٤"
+  },
+  {
+   "w": "glow-producing",
+   "type": "adj.",
+   "ar": "منتِج للضوء",
+   "tag": 0,
+   "src": "درس ٤ · ص ٦٣"
+  },
+  {
+   "w": "coordinated",
+   "type": "adj.",
+   "ar": "منظّم ومتزامن",
+   "tag": 0,
+   "src": "درس ٤ · ص ٦٣"
+  },
+  {
+   "w": "in deep water",
+   "type": "idiom",
+   "ar": "في ورطة كبيرة",
+   "tag": 0,
+   "src": "درس ٤ · ص ٦٤"
+  },
+  {
+   "w": "turn a blind eye",
+   "type": "idiom",
+   "ar": "يتجاهل عن قصد",
+   "tag": 0,
+   "src": "درس ٤ · ص ٦٤"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Adjectives: -ed vs -ing",
+   "sub": "الصفات المشتقة من الأفعال",
+   "point": "-ed بيوصف إحساس الشخص، و -ing بيوصف السبب أو الشيء نفسه.",
+   "rules": [
+    {
+     "h": "-ed",
+     "p": "I'm bored / tired / interested / disappointed = أنا اللي حاسس بالإحساس."
+    },
+    {
+     "h": "-ing",
+     "p": "The lesson is boring / The day was tiring = الشيء هو اللي بيثير الإحساس."
+    },
+    {
+     "h": "اختبار سريع",
+     "p": "لو الكلمة بتوصف شخص وحالته استخدم -ed، ولو بتوصف شيء أو موقف استخدم -ing."
+    }
+   ],
+   "table": {
+    "head": [
+     "الشخص (إحساس)",
+     "الشيء (سبب)"
+    ],
+    "rows": [
+     [
+      "bored",
+      "boring"
+     ],
+     [
+      "tired",
+      "tiring"
+     ],
+     [
+      "interested",
+      "interesting"
+     ],
+     [
+      "disappointed",
+      "disappointing"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "e": "The movie was very boring, so I felt bored.",
+     "a": "الفيلم ممل (سبب) وأنا زهقان (إحساس)."
+    },
+    {
+     "e": "The student was very tired after the exam.",
+     "a": "الطالب هو اللي تعبان."
+    },
+    {
+     "e": "It was a disappointing result.",
+     "a": "النتيجة هي اللي خيّبت الأمل."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "The movie was very bored.",
+     "r": "The movie was very boring.",
+     "n": "الفيلم مش هو اللي حاسس بالزهق."
+    },
+    {
+     "w": "The student was very tiring.",
+     "r": "The student was very tired.",
+     "n": "الطالب تعبان، مش هو اللي بيتعب."
+    },
+    {
+     "w": "I am boring of this lesson.",
+     "r": "I am bored with this lesson.",
+     "n": "الإحساس للشخص بـ-ed، والحرف الصح with."
+    }
+   ]
+  },
+  {
+   "title": "Compound Adjectives",
+   "sub": "الصفات المركّبة",
+   "point": "كلمتين أو أكتر بيعملوا صفة واحدة، والشرطة بتربطهم قبل الاسم فقط، والاسم في الأرقام بيفضل مفرد.",
+   "rules": [
+    {
+     "h": "قبل الاسم",
+     "form": "a three-hour meeting",
+     "p": "الشرطة موجودة، والاسم مفرد حتى لو الرقم أكبر من واحد."
+    },
+    {
+     "h": "بعد الاسم أو الفعل",
+     "form": "The meeting lasted three hours.",
+     "p": "بدون شرطة، والاسم بيرجع جمعه الطبيعي."
+    },
+    {
+     "h": "أشكال شائعة",
+     "p": "adjective + p.p. (well-dressed) / adjective + ing (good-looking) / noun + ing (time-saving) / noun + p.p. (home-made) / noun + adjective (world-famous)."
+    }
+   ],
+   "examples": [
+    {
+     "e": "She is a well-known scientist.",
+     "a": "صفة مركبة قبل الاسم بشرطة."
+    },
+    {
+     "e": "As a footballer, he is well known.",
+     "a": "بعد الاسم بدون شرطة."
+    },
+    {
+     "e": "It was a ten-hour journey.",
+     "a": "رقم + اسم مفرد + شرطة."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "a ten-hours journey",
+     "r": "a ten-hour journey",
+     "n": "في الصفة المركبة الاسم بيفضل مفرد."
+    },
+    {
+     "w": "He is a self made man.",
+     "r": "He is a self-made man.",
+     "n": "الشرطة ضرورية قبل الاسم."
+    },
+    {
+     "w": "We stayed in a five stars hotel.",
+     "r": "We stayed in a five-star hotel.",
+     "n": "مفرد + شرطة."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "Short Story",
+   "purpose": "قصة قصيرة من ثلاثة أجزاء، بجمل بسيطة وتفاصيل حسية.",
+   "steps": [
+    {
+     "h": "البداية",
+     "p": "الشخصيات + الزمان والمكان + الموقف أو المشكلة."
+    },
+    {
+     "h": "الوسط",
+     "p": "الأحداث والتوتر، ومحاولات حل المشكلة، وحوار قصير."
+    },
+    {
+     "h": "النهاية",
+     "p": "حل واضح + الدرس أو الإحساس."
+    }
+   ],
+   "phrases": [
+    "Many years ago, in a quiet…",
+    "Suddenly,…",
+    "Then, without warning,…",
+    "In the end,…",
+    "From that day on,…"
+   ],
+   "sample": "Many years ago, in a small fishing village, people spoke of a strange legend. One summer evening, a young fisherman named Elias was out alone when dark clouds gathered. Suddenly he heard singing, soft and haunting, coming from the rocks. He followed the sound and saw a glowing figure with long silver hair. \"Go home,\" she whispered. \"The sea is angry tonight.\" Elias turned his boat around, and by the time he reached the shore the sky was clear again. He never forgot that voice."
+  },
+  {
+   "title": "Descriptive Paragraph",
+   "purpose": "فقرة وصفية بالصفات والصفات المركبة عن مشهد بحري.",
+   "steps": [
+    {
+     "h": "صورة عامة",
+     "p": "جملة واحدة تعرّف المشهد."
+    },
+    {
+     "h": "حواس",
+     "p": "شكل، صوت، ريحة، إحساس اللمس."
+    },
+    {
+     "h": "صفات مركبة",
+     "p": "ice-cold water، brightly-coloured fish، slow-moving turtle."
+    },
+    {
+     "h": "جملة ختامية",
+     "p": "إحساسك من المشهد."
+    }
+   ],
+   "phrases": [
+    "crystal-clear water",
+    "brightly-coloured fish",
+    "slow-moving turtle",
+    "ice-cold wind",
+    "awe-inspiring view"
+   ],
+   "sample": "The reef looked like a city built of colour. Crystal-clear water let me see every detail: brightly-coloured fish moving between the rocks, a slow-moving turtle crossing below me, and coral shaped like fans and fingers. The water was ice-cold at first, then comfortable. It was an awe-inspiring view, and I understood why people call these reefs underwater cities."
+  }
+ ],
+ "content": [
+  {
+   "h": "قراءة ١ — Coral Reefs",
+   "p": "الشعاب مدينة تحت الماء: تنوّع كبير، لكنها هشة، والتهديدات تلوث وتغير مناخ وصيد مدمّر، والحلول تعليم وسياحة صديقة للبيئة."
+  },
+  {
+   "h": "قراءة ٢ — Into the Depth of the Ocean",
+   "p": "كائنات الأعماق وأعضاؤها المضيئة، أسماك القرش وحاسة الشم، الشعاب كـ«غابات المطر في البحر»، والسلاحف ورحلتها الصعبة بعد الفقس."
+  },
+  {
+   "h": "استماع ١ — Saving the Whales",
+   "p": "بودكاست عن أخطار الحيتان: تصادم السفن، شبكات الصيد، الضوضاء، ودور الدرونات غير التدخلية في الدراسة."
+  },
+  {
+   "h": "استماع ٢ — The Underwater World",
+   "p": "غموض العالم تحت الماء، تواصل الدلافين والحيتان، وأخطار التلوث وتغير المناخ."
+  },
+  {
+   "h": "مواقف وتحدث",
+   "p": "نقاش مزايا وعيوب السياحة في البحر الأحمر وحلول توازن، وRole-play بين عميل صعب الإرضاء وجرسون مقنع باستخدام الصفات."
+  },
+  {
+   "h": "مهارة قراءة",
+   "p": "إيجاد مرادفات وأضداد وتعابير وصفات مركبة داخل النص، واستخدام القاموس الإلكتروني بذكاء."
+  }
+ ],
+ "keyPoints": [
+  "-ed للإحساس و -ing للسبب: I'm bored / The lesson is boring.",
+  "الصفة المركبة بشرطة قبل الاسم فقط، والاسم مفرد في الأرقام: ten-hour.",
+  "الشعاب المرجانية هشة رغم غناها، والتهديد الأكبر التلوث وتغير المناخ.",
+  "الحيتان بتتأذى من السفن والشبكات والضوضاء.",
+  "القصة القصيرة: بداية تعرّف، وسط بتوتّر، نهاية بتحل وتعلّم."
+ ],
+ "quiz": [
+  {
+   "q": "إيه الفرق بين bored وboring؟",
+   "a": "bored إحساس الشخص، وboring صفة الشيء اللي بيسبّب الإحساس."
+  },
+  {
+   "q": "إمتى نكتب الشرطة في الصفة المركبة؟",
+   "a": "لما تيجي قبل الاسم، وبعد الاسم بتتشال."
+  },
+  {
+   "q": "ليه الشعاب المرجانية بتتسمى غابات المطر في البحر؟",
+   "a": "لأنها بتدعم تنوع كبير من الكائنات وتوفر لهم مأوى وغذاء."
+  },
+  {
+   "q": "إيه معنى non-invasive؟",
+   "a": "غير تدخّلي، يعني من غير إيذاء أو أدوات تدخل جسم الكائن."
+  },
+  {
+   "q": "إيه أجزاء القصة القصيرة؟",
+   "a": "بداية (شخصيات ومكان ومشكلة)، وسط (أحداث وتوتر)، نهاية (حل ودرس)."
+  }
+ ],
+ "exam": [
+  {
+   "q": "The documentary was ......... ; I learned a lot from it.",
+   "o": [
+    "fascinating",
+    "fascinated",
+    "bore",
+    "boring"
+   ],
+   "a": 0,
+   "why": "الفيلم الوثائقي هو اللي بيشد، ووصف الشيء بـ-ing.",
+   "owhy": [
+    "",
+    "fascinated إحساس الشخص.",
+    "bore فعل مش صفة.",
+    "boring تناقض مع «اتعلمت منه كتير»."
+   ]
+  },
+  {
+   "q": "I was ......... after the long journey.",
+   "o": [
+    "exhausted",
+    "exhausting",
+    "exhaust",
+    "exhaustion"
+   ],
+   "a": 0,
+   "why": "إحساس الشخص بعد الرحلة ⇒ -ed.",
+   "owhy": [
+    "",
+    "exhausting وصف للرحلة نفسها.",
+    "exhaust فعل.",
+    "exhaustion اسم."
+   ]
+  },
+  {
+   "q": "The lecture was so ......... that half the students fell asleep.",
+   "o": [
+    "boring",
+    "bored",
+    "bore",
+    "boredom"
+   ],
+   "a": 0,
+   "why": "المحاضرة هي السبب ⇒ boring.",
+   "owhy": [
+    "",
+    "bored إحساس الطلبة.",
+    "bore فعل.",
+    "boredom اسم."
+   ]
+  },
+  {
+   "q": "It was a ......... journey; we drove for twelve hours.",
+   "o": [
+    "twelve-hour",
+    "twelve-hours",
+    "twelve hour",
+    "twelve-hours-long"
+   ],
+   "a": 0,
+   "why": "رقم + اسم مفرد + شرطة قبل الاسم.",
+   "owhy": [
+    "",
+    "الاسم جمع غلط في الصفة المركبة.",
+    "بدون شرطة غلط قبل الاسم.",
+    "صيغة غير قياسية."
+   ]
+  },
+  {
+   "q": "She is a ......... scientist; everyone knows her work.",
+   "o": [
+    "world-famous",
+    "world famous",
+    "famous-world",
+    "worldly-famous"
+   ],
+   "a": 0,
+   "why": "صفة مركبة قبل الاسم بشرطة.",
+   "owhy": [
+    "",
+    "بدون شرطة قبل الاسم غلط.",
+    "ترتيب الكلمات مقلوب.",
+    "صيغة غير موجودة."
+   ]
+  },
+  {
+   "q": "He is a ......... man; he never asks for help.",
+   "o": [
+    "self-confident",
+    "self confident",
+    "self-confidence",
+    "confident-self"
+   ],
+   "a": 0,
+   "why": "صفة مركبة: self + confident بشرطة.",
+   "owhy": [
+    "",
+    "بدون شرطة قبل الاسم غلط.",
+    "self-confidence اسم.",
+    "الترتيب مقلوب."
+   ]
+  },
+  {
+   "q": "My grandmother is ......... and still loves hiking.",
+   "o": [
+    "seventy-year-old",
+    "seventy-years-old",
+    "seventy year old",
+    "seventy-years"
+   ],
+   "a": 0,
+   "why": "الصيغة القياسية للعمر كصفة: رقم-year-old.",
+   "owhy": [
+    "",
+    "years بجمع غلط.",
+    "بدون شرطات غلط كصفة.",
+    "ناقصة."
+   ]
+  },
+  {
+   "q": "Coral reefs are extremely ......... and can be damaged easily.",
+   "o": [
+    "fragile",
+    "vivid",
+    "priceless",
+    "magnificent"
+   ],
+   "a": 0,
+   "why": "fragile = هش سهل الكسر، وهو سبب سهولة الضرر.",
+   "owhy": [
+    "",
+    "vivid = زاهي الألوان.",
+    "priceless = غالي جدًا.",
+    "magnificent = مهيب."
+   ]
+  },
+  {
+   "q": "Sea turtles can only ......... in clean water with plenty of food.",
+   "o": [
+    "thrive",
+    "struggle",
+    "collapse",
+    "disrupt"
+   ],
+   "a": 0,
+   "why": "thrive = يزدهر وينمو.",
+   "owhy": [
+    "",
+    "struggle = يكافح.",
+    "collapse = ينهار.",
+    "disrupt = يعطّل."
+   ]
+  },
+  {
+   "q": "Rising sea levels cause severe coastal ......... year after year.",
+   "o": [
+    "erosion",
+    "expansion",
+    "eruption",
+    "edition"
+   ],
+   "a": 0,
+   "why": "erosion = تآكل الشواطئ.",
+   "owhy": [
+    "",
+    "expansion = تمدد.",
+    "eruption = ثوران بركان.",
+    "edition = إصدار كتاب."
+   ]
+  },
+  {
+   "q": "Noisy ship traffic can ......... whales' communication.",
+   "o": [
+    "disrupt",
+    "detect",
+    "thrive",
+    "hatch"
+   ],
+   "a": 0,
+   "why": "disrupt = يعطّل ويقطع.",
+   "owhy": [
+    "",
+    "detect = يكتشف.",
+    "thrive = يزدهر.",
+    "hatch = يفقس."
+   ]
+  },
+  {
+   "q": "The scientists used ......... drones so they would not disturb the whales.",
+   "o": [
+    "non-invasive",
+    "hazardous",
+    "entangled",
+    "vivid"
+   ],
+   "a": 0,
+   "why": "non-invasive = غير تدخّلي، وده اللي يمنع الإزعاج.",
+   "owhy": [
+    "",
+    "hazardous = خطير.",
+    "entangled = متشابك.",
+    "vivid = زاهي."
+   ]
+  },
+  {
+   "q": "The melody was so ......... that it stayed in my mind for days.",
+   "o": [
+    "haunting",
+    "fragile",
+    "hazardous",
+    "coordinated"
+   ],
+   "a": 0,
+   "why": "haunting = عالق في الذهن ومؤثر.",
+   "owhy": [
+    "",
+    "fragile = هش.",
+    "hazardous = خطير.",
+    "coordinated = متزامن."
+   ]
+  },
+  {
+   "q": "The old fisherman was ......... to protecting the reef; he worked for it for thirty years.",
+   "o": [
+    "dedicated",
+    "entangled",
+    "bleached",
+    "endangered"
+   ],
+   "a": 0,
+   "why": "dedicated to = متفانٍ في خدمة شيء.",
+   "owhy": [
+    "",
+    "entangled = متشابك.",
+    "bleached = فقد لونه.",
+    "endangered = مهدد بالانقراض."
+   ]
+  },
+  {
+   "q": "Don't ......... the value of the ocean; it keeps us alive.",
+   "o": [
+    "underestimate",
+    "detect",
+    "thrive",
+    "coordinate"
+   ],
+   "a": 0,
+   "why": "underestimate = يقلّل من القيمة.",
+   "owhy": [
+    "",
+    "detect = يكتشف.",
+    "thrive = يزدهر.",
+    "coordinate = ينسّق."
+   ]
+  }
+ ]
+}

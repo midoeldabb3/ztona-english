@@ -45,10 +45,10 @@
    "title": "Marine Life",
    "titleAr": "الحياة البحرية",
    "part": "الترم الأول",
-   "status": "soon",
+   "status": "ready",
    "file": "unit-4.json",
-   "words": 0,
-   "examCount": 0,
+   "words": 35,
+   "examCount": 15,
    "summary": "الشعاب المرجانية والحيتان، والصفات والصفات المركبة، وكتابة قصة قصيرة."
   },
   {
