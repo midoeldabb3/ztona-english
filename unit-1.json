@@ -1,0 +1,987 @@
+{
+ "id": 1,
+ "label": "الوحدة الأولى",
+ "title": "Inside the World of Care",
+ "titleAr": "عالم الرعاية",
+ "part": "الترم الأول",
+ "source": "منهج إنجليزي الصف الثالث الثانوي ٢٠٢٥/٢٠٢٦ — الوحدة ١ (صفحات ١٢–٢٣)",
+ "tagline": "الرعاية الصحية والتمريض والطوارئ، ومعاها المضارع التام البسيط والمستمر، وكتابة Blog Post.",
+ "examMinutes": 20,
+ "ztona": [
+  {
+   "t": "الوحدة بتدور على الرعاية: ممرضة في وردية ١٢ ساعة، مكالمة طوارئ، وقسم استقبال حالات حرجة. الفكرة اللي بتتكرر في كل نص إن الشغل الطبي مش فرد واحد، هو فريق بيتكلم ويتسلّم.",
+   "why": "كل نص في الوحدة تقريبًا بيقفل على نفس الجملة: التعاون. لما تلاقي سؤال «إيه اللي بيخلي الممرضة ناجحة؟» أو «إيه اللي بيظهره الموقف؟» الإجابة غالبًا فيها teamwork أو تواصل واضح.",
+   "ex": {
+    "q": "الامتحان بيسأل: What makes the team able to handle emergencies?",
+    "steps": [
+     "شوف النص بيعيد إيه: تعليمات واضحة، توزيع أدوار، تسليم معلومات.",
+     "اختار الاختيار اللي فيه كلمة teamwork أو clear communication، مش الاختيار اللي بيتكلم عن شخص واحد شاطر."
+    ],
+    "a": "clear instructions and teamwork"
+   },
+   "ask": "اشرح بكلامك: ليه الشغل الطبي محتاج فريق مش شخص واحد؟",
+   "ans": "لأن الحالة الواحدة بتحتاج تشخيص وتمريض وأشعة وأدوية في نفس الوقت، وأي معلومة ناقصة في التسليم بتأثر على المريض."
+  },
+  {
+   "t": "المضارع التام البسيط (have/has + p.p.) بيركّز على النتيجة: الفعل خلص، أو حصل عدد مرات، أو تجربة في الحياة، وسايبة أثر دلوقتي.",
+   "why": "الاسم نفسه بيقول: perfect يعني مكتمل. فالسؤال اللي بيسأل «حصل ولا لأ؟» أو «كام مرة؟» إجابته Present Perfect Simple.",
+   "ex": {
+    "q": "The doctors ......... many patients today. (treated / have treated / are treating)",
+    "steps": [
+     "في today، والكلام عن حصيلة لحد دلوقتي.",
+     "مفيش استمرار ولا مدة، فيه نتيجة: عدد المرضى اللي اتعالجوا.",
+     "يبقى تام بسيط."
+    ],
+    "a": "have treated"
+   },
+   "ask": "إمتى تختار التام البسيط ومش المستمر؟",
+   "ans": "لما يهمك النتيجة أو العدد أو الخبرة، مش مدة الفعل ولا استمراره."
+  },
+  {
+   "t": "المضارع التام المستمر (have/has been + V-ing) بيركّز على المدة والاستمرار: الفعل بدأ في الماضي ولسه مكمل، أو لسه خلص ودلوقتي فيه أثر واضح.",
+   "why": "كلمة been + ing معناها «كان في وسط الفعل». عشان كده بيستخدم مع since و for و all day و how long.",
+   "ex": {
+    "q": "Nurses ......... in the emergency room since early morning.",
+    "steps": [
+     "since early morning = نقطة بداية ومدة مستمرة.",
+     "الفاعل جمع، يبقى have been + ing.",
+     "الإجابة: have been working."
+    ],
+    "a": "have been working"
+   },
+   "ask": "إيه اللي بيخلي «I have been studying all night» أصح من «I have studied all night»؟",
+   "ans": "لأن السبب في التعب هو استمرار المذاكرة طول الليل، مش مجرد إنها خلصت."
+  },
+  {
+   "t": "في المبني للمجهول مع التام: have/has + been + p.p.، ولما الشغلة هي المهم مش اللي عملها بنستخدمه.",
+   "why": "الشكل فيه been مرتين لو حسبت اللي جوه: has been cleaned. اللي بيعمل الفعل مش مهم، المهم إن الشغل اتعمل.",
+   "ex": {
+    "q": "They have built a new hospital recently. (rewrite passive)",
+    "steps": [
+     "المفعول A new hospital يبقى في الأول.",
+     "have + been + built.",
+     "النتيجة: A new hospital has been built recently."
+    ],
+    "a": "A new hospital has been built recently."
+   },
+   "ask": "ليه بنقول has been improved ومش have be improved؟",
+   "ans": "لأن الفاعل مفرد (School) فبياخد has، والفعل لازم past participle مش مصدر."
+  },
+  {
+   "t": "أفعال الحالة زي know و see و understand مش بتاخد -ing، حتى لو المعنى مستمر.",
+   "why": "لأنها مش أفعال حركة، هي حالة ثابتة. فالسؤال اللي بيقول have you been knowing بيبقى غلط من أول كلمة.",
+   "ex": {
+    "q": "She has ......... him for 10 years. (know / known / knowing)",
+    "steps": [
+     "know فعل حالة، مفيش منه صيغة مستمرة هنا.",
+     "بعد has بنحتاج p.p.",
+     "الإجابة: known."
+    ],
+    "a": "known"
+   },
+   "ask": "هات مثالين على أفعال حالة ومتستخدمهمش في المستمر.",
+   "ans": "know و understand (وكمان believe و own)."
+  },
+  {
+   "t": "التعبيرات (idioms) في الوحدة بتتسأل بمعناها مش بترجمتها الحرفية: spring into action، teamwork makes the dream work، pale as a ghost، rained cats and dogs.",
+   "why": "الـ idiom جملة جاهزة معناها مش مجموع كلماتها، فلو ترجمت كلمة كلمة هتغلط. عشان كده بنحفظ المعنى كوحدة واحدة.",
+   "ex": {
+    "q": "The team sprang into action when the victim arrived. (معنى sprang into action)",
+    "steps": [
+     "spring = ينط بسرعة، action = تصرف.",
+     "مع بعض: اتحرك فورًا وبسرعة.",
+     "مش معناها نط في الهوا."
+    ],
+    "a": "started working quickly to deal with the situation"
+   },
+   "ask": "هات idiom من الوحدة واستخدمه في جملة من عندك.",
+   "ans": "pale as a ghost — After the accident he was pale as a ghost."
+  },
+  {
+   "t": "مهارة كتابة الوحدة Blog Post: عنوان جذاب، مقدمة بتشد القارئ، جسم بيحكي التجربة بالتفاصيل، وخاتمة بسؤال أو رأي.",
+   "why": "التدوينة بتتكلم بصوت شخصي، فالسؤال في آخرها بيدعو القارئ يشارك، وده اللي بيميّزها عن المقال الرسمي.",
+   "ex": {
+    "q": "المطلوب في الامتحان: اكتب مقدمة تدوينة عن يوم صعب في المستشفى.",
+    "steps": [
+     "ابدأ بسؤال أو موقف يشد: Have you ever spent a whole night in a hospital?",
+     "حدد الموضوع: I want to share what happened last week.",
+     "بلاش تفاصيل من الأول، خلي التفاصيل للجسم."
+    ],
+    "a": "سؤال في الأول + جملة تعرّف الموضوع، ومش أكتر من سطرين."
+   },
+   "ask": "اكتب جملة افتتاحية لتدوينة عن نزلة برد شديدة.",
+   "ans": "Have you ever had a cold that made you forget what feeling healthy means?"
+  }
+ ],
+ "vocab": [
+  {
+   "w": "shift",
+   "type": "n.",
+   "ar": "وردية / نوبة عمل",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "buzz",
+   "type": "n.",
+   "ar": "ضجة وطنين",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "administer",
+   "type": "v.",
+   "ar": "يُعطي / يُقدّم دواء أو علاج",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "attention",
+   "type": "n.",
+   "ar": "انتباه / رعاية واهتمام",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "victim",
+   "type": "n.",
+   "ar": "ضحية",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "chaos",
+   "type": "n.",
+   "ar": "فوضى / ارتباك تام",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "heartbreaking",
+   "type": "adj.",
+   "ar": "مُحزّن / يُفطر القلب",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "rewarding",
+   "type": "adj.",
+   "ar": "مُرضي / يدّي إحساس بالرضا",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "kick off",
+   "type": "phr. v.",
+   "ar": "يبدأ بحماس أو بسرعة",
+   "tag": 2,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "rollercoaster",
+   "type": "n.",
+   "ar": "تجربة متقلبة فيها صعود وهبوط",
+   "tag": 1,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "medication",
+   "type": "n.",
+   "ar": "دواء / علاج",
+   "tag": 1,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "beep",
+   "type": "v./n.",
+   "ar": "يُصدر صوت «بيب» قصير",
+   "tag": 1,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "chart",
+   "type": "n.",
+   "ar": "ملف / جدول بيانات المريض",
+   "tag": 0,
+   "src": "درس ١ · ص ١٣"
+  },
+  {
+   "w": "night shift",
+   "type": "n.",
+   "ar": "وردية الليل",
+   "tag": 0,
+   "src": "درس ١ · ص ١٣"
+  },
+  {
+   "w": "spring into action",
+   "type": "idiom",
+   "ar": "يتحرك فورًا وبسرعة",
+   "tag": 0,
+   "src": "درس ١ · ص ١٤"
+  },
+  {
+   "w": "collapse",
+   "type": "v.",
+   "ar": "ينهار / يسقط فجأة",
+   "tag": 2,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "grab",
+   "type": "v.",
+   "ar": "يمسك بسرعة وبقوة",
+   "tag": 2,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "CPR",
+   "type": "n.",
+   "ar": "إنعاش قلبي رئوي",
+   "tag": 2,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "consciousness",
+   "type": "n.",
+   "ar": "الوعي / الإدراك",
+   "tag": 2,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "chest",
+   "type": "n.",
+   "ar": "الصدر",
+   "tag": 1,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "pulse",
+   "type": "n.",
+   "ar": "النبض",
+   "tag": 1,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "paramedics",
+   "type": "n.",
+   "ar": "المسعفون",
+   "tag": 1,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "ambulance",
+   "type": "n.",
+   "ar": "عربية إسعاف",
+   "tag": 0,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "operator",
+   "type": "n.",
+   "ar": "موظف استقبال خط الطوارئ",
+   "tag": 0,
+   "src": "درس ٢ · ص ١٦"
+  },
+  {
+   "w": "scope",
+   "type": "n.",
+   "ar": "منظار / أداة فحص طبية",
+   "tag": 2,
+   "src": "درس ٤ · ص ٢١"
+  },
+  {
+   "w": "stitch",
+   "type": "v./n.",
+   "ar": "يخيط جرحًا / غرزة",
+   "tag": 1,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "clutched",
+   "type": "v.",
+   "ar": "تشبّث / قبض بقوة",
+   "tag": 1,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "groaning",
+   "type": "v.",
+   "ar": "يئن من الألم",
+   "tag": 1,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "swallow",
+   "type": "v.",
+   "ar": "يبلع",
+   "tag": 1,
+   "src": "درس ٤ · ص ٢١"
+  },
+  {
+   "w": "urgency",
+   "type": "n.",
+   "ar": "إلحاح / ضرورة عاجلة",
+   "tag": 1,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "forehead",
+   "type": "n.",
+   "ar": "الجبهة",
+   "tag": 0,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "moaned",
+   "type": "v.",
+   "ar": "اشتكى / أنّة من الألم",
+   "tag": 0,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "sterile",
+   "type": "adj.",
+   "ar": "معقّم",
+   "tag": 0,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "exhausted",
+   "type": "adj.",
+   "ar": "منهك / مرهق جدًا",
+   "tag": 0,
+   "src": "درس ٤ · ص ٢١"
+  },
+  {
+   "w": "wept",
+   "type": "v.",
+   "ar": "بكى",
+   "tag": 0,
+   "src": "درس ٤ · ص ٢٠"
+  },
+  {
+   "w": "prescription",
+   "type": "n.",
+   "ar": "روشتة / وصفة طبية",
+   "tag": 0,
+   "src": "درس ٥ · ص ٢٣"
+  },
+  {
+   "w": "symptoms",
+   "type": "n.",
+   "ar": "أعراض المرض",
+   "tag": 0,
+   "src": "درس ٥ · ص ٢٣"
+  },
+  {
+   "w": "sore throat",
+   "type": "n.",
+   "ar": "التهاب / ألم في الزور",
+   "tag": 0,
+   "src": "درس ٥ · ص ٢٣"
+  },
+  {
+   "w": "appointment",
+   "type": "n.",
+   "ar": "موعد مع دكتور",
+   "tag": 0,
+   "src": "درس ٥ · ص ٢٣"
+  },
+  {
+   "w": "stethoscope",
+   "type": "n.",
+   "ar": "سماعة الطبيب",
+   "tag": 0,
+   "src": "درس ٥ · ص ٢٣"
+  },
+  {
+   "w": "miserable",
+   "type": "adj.",
+   "ar": "بائس / تعبان ومتضايق جدًا",
+   "tag": 0,
+   "src": "درس ٥ · ص ٢٣"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Present Perfect Simple",
+   "sub": "المضارع التام البسيط · have/has + past participle",
+   "point": "السؤال اللي إجابته «حصل / محصلش» أو «كام مرة» أو «النتيجة إيه» إجابته التام البسيط.",
+   "rules": [
+    {
+     "h": "التكوين",
+     "form": "have/has + p.p.",
+     "p": "الفاعل المفرد الغائب (he/she/it) بياخد has، والباقي have."
+    },
+    {
+     "h": "الاستخدام",
+     "p": "فعل خلص وله نتيجة في الحاضر، أو خبرة في الحياة، أو عدد المرات، أو حاجة بدأت في الماضي ولسه مرتبطة بالحاضر."
+    },
+    {
+     "h": "المبني للمجهول",
+     "form": "have/has + been + p.p.",
+     "p": "لما اللي عمل الفعل مش مهم: Their project hasn't been finished yet."
+    },
+    {
+     "h": "كلمات دالة",
+     "p": "just / already / yet / ever / never / recently / so far / this week / how many times."
+    }
+   ],
+   "examples": [
+    {
+     "e": "She has visited Paris three times.",
+     "a": "زارت باريس ٣ مرات — خبرة وعدد."
+    },
+    {
+     "e": "The patient has just gone to the recovery room.",
+     "a": "المريض لسه رايح لغرفة الإفاقة — نتيجة قريبة."
+    },
+    {
+     "e": "A new hospital has been built recently.",
+     "a": "مستشفى جديد اتبنى — مجهول."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "She has know him for 10 years.",
+     "r": "She has known him for 10 years.",
+     "n": "بعد has لازم past participle، و know فعل حالة."
+    },
+    {
+     "w": "School have be improved.",
+     "r": "The school has been improved.",
+     "n": "مفرد ياخد has، والمجهول محتاج been + p.p."
+    },
+    {
+     "w": "How many times have you been seeing that movie?",
+     "r": "How many times have you seen that movie?",
+     "n": "عدد المرات = تام بسيط، مش مستمر."
+    }
+   ]
+  },
+  {
+   "title": "Present Perfect Continuous",
+   "sub": "المضارع التام المستمر · have/has been + V-ing",
+   "point": "لو السؤال فيه مدة أو استمرار (since / for / how long / all night) يبقى التام المستمر، بشرط إن الفعل مش فعل حالة.",
+   "rules": [
+    {
+     "h": "التكوين",
+     "form": "have/has + been + V-ing",
+     "p": "been ثابتة، والفعل بياخد ing."
+    },
+    {
+     "h": "الاستخدام",
+     "p": "فعل بدأ في الماضي ولسه مستمر، أو لسه خلص ودلوقتي فيه أثر واضح، أو تركيز على المدة، أو عادة مؤقتة."
+    },
+    {
+     "h": "الفرق عن البسيط",
+     "p": "البسيط بيعدّ النتيجة، المستمر بيقيس المدة. «I have read the book» خلصتها. «I have been reading the book» لسه بقرا."
+    },
+    {
+     "h": "كلمات دالة",
+     "p": "for / since / all day / all night / how long / lately."
+    }
+   ],
+   "examples": [
+    {
+     "e": "Nurses have been working since early morning.",
+     "a": "شغالين من الصبح ولسه مكملين."
+    },
+    {
+     "e": "My hands are dirty because I have been working in the garden.",
+     "a": "الأثر واضح دلوقتي بسبب استمرار الفعل."
+    },
+    {
+     "e": "How long have you been learning English?",
+     "a": "سؤال عن المدة."
+    }
+   ],
+   "mistakes": [
+    {
+     "w": "I'm tired because I have studied all night.",
+     "r": "I'm tired because I have been studying all night.",
+     "n": "التعب سببه الاستمرار، مش النتيجة."
+    },
+    {
+     "w": "He's out of breath because he has run.",
+     "r": "He's out of breath because he has been running.",
+     "n": "نفس السبب: استمرار الفعل."
+    },
+    {
+     "w": "She has been knowing him for years.",
+     "r": "She has known him for years.",
+     "n": "know فعل حالة، ممنوع معه ing."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "title": "Blog Post",
+   "purpose": "تدوينة عن تجربة شخصية، ١٨٠–٢٠٠ كلمة، بأسلوب غير رسمي أو شبه رسمي.",
+   "steps": [
+    {
+     "h": "عنوان جذاب",
+     "p": "عنوان يخلي القارئ يدوس: سؤال، أو رقم، أو وعد. مثال: My Unwelcome Visitor."
+    },
+    {
+     "h": "مقدمة (فقرة أو فقرتين)",
+     "p": "عرّف الموضوع وشد القارئ بسؤال أو موقف، من غير تفاصيل."
+    },
+    {
+     "h": "جسم (٢–٤ فقرات)",
+     "p": "احكي التجربة بالتفاصيل: إيه اللي حصل، إحساسك، وإيه اللي عملته."
+    },
+    {
+     "h": "خاتمة",
+     "p": "لخّص الدرس اللي اتعلمته، واختم بسؤال للقارئ أو دعوة للتعليق."
+    }
+   ],
+   "phrases": [
+    "Have you ever…?",
+    "I want to share something that happened to me recently.",
+    "At first, I didn't think it was serious.",
+    "After a few days, I decided to…",
+    "This experience reminded me how important…",
+    "Let me know in the comments!"
+   ],
+   "sample": "Have you ever had a cold that ruined a whole week? Two weeks ago I started to feel tired and I had a small cough. I did not take it seriously. Then my throat got sore, my nose kept running, and I could not sleep at night. After a few days I called my clinic and made an appointment. The doctor checked my throat and took my temperature, then gave me a prescription and told me to rest. Now I feel much better, and I understand why sleep and water matter more than any medicine."
+  },
+  {
+   "title": "Shift Note",
+   "purpose": "ملاحظة قصيرة بتسلّمها لممرضة الوردية اللي بعدك، ٦–٨ سطور.",
+   "steps": [
+    {
+     "h": "بيانات المريض",
+     "p": "اسم أو رقم الغرفة، والحالة الحالية في سطر."
+    },
+    {
+     "h": "اللي حصل",
+     "p": "أهم الأحداث أو التغييرات في الوردية."
+    },
+    {
+     "h": "العلاج",
+     "p": "الدواء أو الإجراء اللي اتاخد، والوقت."
+    },
+    {
+     "h": "المطلوب من الوردية الجاية",
+     "p": "مهمة واضحة: راقب النبض كل ساعة، أو بلّغ الدكتور لو الحرارة زادت."
+    }
+   ],
+   "phrases": [
+    "Patient in room 12, stable.",
+    "At 6 p.m. he complained of…",
+    "I administered…",
+    "Please check his pulse every hour.",
+    "Inform the doctor if…"
+   ],
+   "sample": "Room 12 — Mr. Ramy, recovering from surgery. At 5 p.m. he had a sharp pain in his back; I gave him the prescribed painkiller and he felt better after twenty minutes. His temperature is normal. Please check his pulse every hour and inform the doctor if the pain comes back."
+  }
+ ],
+ "content": [
+  {
+   "h": "قراءة ١ — A Day in the Life of a Hospital Nurse",
+   "p": "يوم ممرضة اسمها Sarah في وردية ١٢ ساعة: مراجعة الملفات، إعطاء الأدوية، حالة طارئة من حادث، تعاون الفريق، وتعب في الآخر مع إحساس بالرضا."
+  },
+  {
+   "h": "قراءة ٢ — قسم الطوارئ",
+   "p": "نص عن ليلة في الـ ER: مصاب حادث محتاج خياطة، عامل بناء شاحب من نزيف، وطفل بلع عملة اتشالت بمنظار مرن. بيقارن بين فوضى الليل وهدوء الصبح."
+  },
+  {
+   "h": "استماع ١ — مكالمة طوارئ",
+   "p": "مكالمة على رقم الإسعاف: الجار وقع، لازم توصف الوعي والتنفس والنبض، وهل اتعمل CPR ولا لأ."
+  },
+  {
+   "h": "استماع ٢ — Tired Hands, Caring Hearts",
+   "p": "عن ساعات العمل الطويلة للأطباء والممرضين، وتأثيرها العاطفي، وإنهم رغم ده بيكملوا."
+  },
+  {
+   "h": "مواقف وتحدث",
+   "p": "Role-play بين ممرضة ومريض (إيه اللي تسأل عنه، وإزاي تطمّنه)، وإعادة تمثيل مكالمة الطوارئ بتفاصيل زيادة."
+  },
+  {
+   "h": "مهارة فهم مقروء",
+   "p": "تحديد الفكرة الرئيسية، والأدلة الداعمة، وبنية النص: زمني، سبب ونتيجة، ولا مقارنة."
+  },
+  {
+   "h": "أخطاء وتمارين الوحدة",
+   "p": "مطابقة معاني، أكمل بالكلمة، صح وغلط، تصحيح خطأ، وتحويل للمجهول في التام."
+  }
+ ],
+ "keyPoints": [
+  "التام البسيط للنتيجة والعدد والخبرة، والتام المستمر للمدة والاستمرار.",
+  "بعد have/has لازم past participle: known مش know، وseen مش saw.",
+  "المجهول في التام: have/has + been + p.p.",
+  "أفعال الحالة (know, understand, believe) ممنوع معاها ing.",
+  "الـ idiom بيتحفظ بمعناه كوحدة: pale as a ghost = شاحب جدًا.",
+  "التدوينة: عنوان + مقدمة بتشد + جسم بالتفاصيل + خاتمة بسؤال."
+ ],
+ "quiz": [
+  {
+   "q": "إيه الفرق في جملة واحدة بين have treated و have been treating؟",
+   "a": "الأولى بتركّز على النتيجة أو العدد، والتانية على المدة والاستمرار."
+  },
+  {
+   "q": "كام شكل للمجهول في المضارع التام؟",
+   "a": "شكل واحد: have/has + been + past participle."
+  },
+  {
+   "q": "ليه «She has been knowing him» غلط؟",
+   "a": "لأن know فعل حالة مش بيتاخد معه ing، الصح has known."
+  },
+  {
+   "q": "إيه معنى spring into action؟",
+   "a": "إن الفريق يتحرك فورًا وبسرعة للتعامل مع الموقف."
+  },
+  {
+   "q": "إيه أول حاجة بتعملها الممرضة لما مريض يوصل؟",
+   "a": "تقييم الحالة: الوعي والتنفس والنبض، ومراجعة الملف والتاريخ المرضي."
+  },
+  {
+   "q": "إيه أجزاء الـ Blog Post بالترتيب؟",
+   "a": "عنوان جذاب، مقدمة، جسم بالتفاصيل، خاتمة بسؤال أو رأي."
+  }
+ ],
+ "exam": [
+  {
+   "q": "The nurse ......... the patient's medicine at eight o'clock.",
+   "o": [
+    "administered",
+    "collapsed",
+    "grabbed",
+    "clutched"
+   ],
+   "a": 0,
+   "why": "administer = يُعطي دواء أو علاج، وهي اللي تناسب «medicine».",
+   "owhy": [
+    "",
+    "collapse = ينهار فجأة، مش معناها يعطي دواء.",
+    "grab = يمسك بسرعة، مش إعطاء دواء.",
+    "clutch = يتشبث، ومش معناها إعطاء دواء."
+   ]
+  },
+  {
+   "q": "After the accident, the ......... was rushed to the emergency room.",
+   "o": [
+    "victim",
+    "shift",
+    "pulse",
+    "scope"
+   ],
+   "a": 0,
+   "why": "victim = الضحية اللي اتأذت في حادث.",
+   "owhy": [
+    "",
+    "shift = وردية عمل.",
+    "pulse = النبض.",
+    "scope = منظار/أداة فحص."
+   ]
+  },
+  {
+   "q": "When the power went off, the hospital was in complete ......... .",
+   "o": [
+    "chaos",
+    "attention",
+    "medication",
+    "reward"
+   ],
+   "a": 0,
+   "why": "chaos = فوضى وارتباط تام، وده اللي بيحصل وقت انقطاع الكهربا.",
+   "owhy": [
+    "",
+    "attention = انتباه.",
+    "medication = دواء.",
+    "reward (n.) = مكافأة."
+   ]
+  },
+  {
+   "q": "Nursing is a ......... job; you go home tired but you feel you did something good.",
+   "o": [
+    "rewarding",
+    "heartbreaking",
+    "sterile",
+    "exhausted"
+   ],
+   "a": 0,
+   "why": "rewarding = يدّي إحساس بالرضا لأنك ساعدت حد، وده مطابق للجملة.",
+   "owhy": [
+    "",
+    "heartbreaking = مُحزّن، عكس المعنى المطلوب.",
+    "sterile = معقّم.",
+    "exhausted = منهك، وده حال الشخص مش وصف الشغل."
+   ]
+  },
+  {
+   "q": "The paramedic checked the man's ......... to see how fast his heart was beating.",
+   "o": [
+    "pulse",
+    "forehead",
+    "chest",
+    "stitch"
+   ],
+   "a": 0,
+   "why": "pulse = النبض، وهو اللي بيقيس سرعة ضربات القلب.",
+   "owhy": [
+    "",
+    "forehead = الجبهة، مش مكان قياس النبض.",
+    "chest = الصدر، مكان مش قياس.",
+    "stitch = غرزة/خياطة جرح."
+   ]
+  },
+  {
+   "q": "The frightened child ......... her mother's hand tightly.",
+   "o": [
+    "grabbed",
+    "moaned",
+    "swallowed",
+    "collapsed"
+   ],
+   "a": 0,
+   "why": "grab = يمسك بقوة وبسرعة، وده اللي بيتعمل مع اليد.",
+   "owhy": [
+    "",
+    "moan = يئن.",
+    "swallow = يبلع.",
+    "collapse = ينهار."
+   ]
+  },
+  {
+   "q": "The patient began to ......... quietly while the nurse cleaned his wound.",
+   "o": [
+    "moan",
+    "administer",
+    "grab",
+    "beep"
+   ],
+   "a": 0,
+   "why": "moan = يئن من الألم، وده اللي بيعمله المريض وقت التنظيف.",
+   "owhy": [
+    "",
+    "administer = يُعطي دواء.",
+    "grab = يمسك.",
+    "beep = صوت جهاز إلكتروني، مش صوت إنسان."
+   ]
+  },
+  {
+   "q": "Watching children suffer is truly ......... .",
+   "o": [
+    "heartbreaking",
+    "rewarding",
+    "sterile",
+    "sociable"
+   ],
+   "a": 0,
+   "why": "heartbreaking = مُحزّن جدًا، وده المعنى المناسب للموقف.",
+   "owhy": [
+    "",
+    "rewarding = مُرضي، عكس المعنى.",
+    "sterile = معقّم.",
+    "sociable = اجتماعي."
+   ]
+  },
+  {
+   "q": "Nurses usually work an eight-hour ......... .",
+   "o": [
+    "shift",
+    "buzz",
+    "chart",
+    "pulse"
+   ],
+   "a": 0,
+   "why": "shift = وردية عمل، وهي اللي بتتقاس بالساعات.",
+   "owhy": [
+    "",
+    "buzz = ضجة وطنين.",
+    "chart = ملف/جدول بيانات المريض.",
+    "pulse = النبض."
+   ]
+  },
+  {
+   "q": "The football match will ......... at exactly seven o'clock.",
+   "o": [
+    "kick off",
+    "kick out",
+    "kick in",
+    "kick up"
+   ],
+   "a": 0,
+   "why": "kick off = يبدأ، وهي التعبير الصح لبداية المباراة.",
+   "owhy": [
+    "",
+    "kick out = يطرد حد.",
+    "kick in = يبدأ يشتغل (زي الدوا أو التأثير)، مش لبداية حدث.",
+    "kick up = يثير مشكلة."
+   ]
+  },
+  {
+   "q": "My hands are dirty because I ......... in the garden all morning.",
+   "o": [
+    "have been working",
+    "have worked",
+    "work",
+    "was working"
+   ],
+   "a": 0,
+   "why": "all morning = مدة مستمرة، والأثر واضح دلوقتي، فالتام المستمر.",
+   "owhy": [
+    "",
+    "have worked بتركّز على النتيجة مش على استمرار المدة.",
+    "work مضارع بسيط، ومش بيربط الماضي بالحاضر.",
+    "was working ماضي مستمر، والجملة بتتكلم عن أثر دلوقتي."
+   ]
+  },
+  {
+   "q": "She ......... him for ten years, so she knows him well.",
+   "o": [
+    "has known",
+    "has been knowing",
+    "knows",
+    "knew"
+   ],
+   "a": 0,
+   "why": "know فعل حالة مش بيتاخد معه ing، وبعد has نحتاج p.p. = known.",
+   "owhy": [
+    "",
+    "has been knowing غلط لأن know فعل حالة.",
+    "knows مش بيربط عشر سنين لحد دلوقتي.",
+    "knew ماضي بسيط ومش بيوصل للحاضر."
+   ]
+  },
+  {
+   "q": "The new equipment ......... yet.",
+   "o": [
+    "hasn't been installed",
+    "hasn't installed",
+    "didn't install",
+    "isn't installing"
+   ],
+   "a": 0,
+   "why": "المعدات هي اللي بتتركّب، يبقى مجهول: has/has + been + p.p.، و yet بتستخدم مع التام.",
+   "owhy": [
+    "",
+    "hasn't installed معناه إن المعدات بتركّب حاجة تانية، وده مش منطقي.",
+    "didn't install ماضي بسيط، ومش مع yet هنا.",
+    "isn't installing مضارع مستمر، ومش بيدّي معنى «لسه ما اتركّبتش»."
+   ]
+  },
+  {
+   "q": "How many times ......... this film?",
+   "o": [
+    "have you seen",
+    "have you been seeing",
+    "did you saw",
+    "are you seeing"
+   ],
+   "a": 0,
+   "why": "عدد المرات = تام بسيط: have + p.p.",
+   "owhy": [
+    "",
+    "have you been seeing بتركّز على الاستمرار، ومش مع عدد المرات.",
+    "did you saw غلط لأن بعد did بنستخدم المصدر: did you see.",
+    "are you seeing مضارع مستمر، ومش بيسأل عن عدد المرات."
+   ]
+  },
+  {
+   "q": "The team ......... for three hours without a break.",
+   "o": [
+    "has been working",
+    "has worked",
+    "worked",
+    "works"
+   ],
+   "a": 0,
+   "why": "for three hours + مفيش استراحة = مدة مستمرة، يبقى التام المستمر.",
+   "owhy": [
+    "",
+    "has worked بتركّز على النتيجة مش على استمرار المدة.",
+    "worked ماضي بسيط ومش موصل للحاضر.",
+    "works مضارع بسيط، ومش بيدّي معنى المدة."
+   ]
+  },
+  {
+   "q": "The school ......... with new computers this year.",
+   "o": [
+    "has been equipped",
+    "has equipped",
+    "have equipped",
+    "is equipping"
+   ],
+   "a": 0,
+   "why": "المدرسة مفرد ⇒ has، والمدرسة هي اللي اتجهزت ⇒ مجهول been + p.p.",
+   "owhy": [
+    "",
+    "has equipped معناه إن المدرسة جهزت حاجة تانية.",
+    "have equipped فاعل مفرد ياخد has.",
+    "is equipping مضارع مستمر ومش بيدّي معنى التام."
+   ]
+  },
+  {
+   "q": "He is out of breath because he ......... .",
+   "o": [
+    "has been running",
+    "has run",
+    "ran",
+    "runs"
+   ],
+   "a": 0,
+   "why": "التعب الحالي سببه استمرار الجري، فالتام المستمر.",
+   "owhy": [
+    "",
+    "has run بتركّز على إن الفعل خلص، مش على استمراره.",
+    "ran ماضي بسيط ومش بيربط بالحاضر.",
+    "runs مضارع بسيط ومش بيربط السبب بالنتيجة."
+   ]
+  },
+  {
+   "q": "The staff ......... training sessions all week.",
+   "o": [
+    "have been attending",
+    "has been attending",
+    "attended",
+    "are attend"
+   ],
+   "a": 0,
+   "why": "staff جمع ⇒ have been + V-ing، و all week = مدة.",
+   "owhy": [
+    "",
+    "has been attending فاعل جمع ياخد have.",
+    "attended ماضي بسيط ومش موصل للحاضر.",
+    "are attend غلط تركيبًا."
+   ]
+  },
+  {
+   "q": "When the victim arrived, the whole team ......... .",
+   "o": [
+    "sprang into action",
+    "took the heat",
+    "faced the music",
+    "climbed the ladder"
+   ],
+   "a": 0,
+   "why": "spring into action = يتحرك فورًا وبسرعة للتعامل مع الموقف.",
+   "owhy": [
+    "",
+    "take the heat = يتحمّل النقد.",
+    "face the music = يواجه النتائج الوحشة.",
+    "climb the ladder تعبير عن الترقي في الشغل، ومش مناسب هنا."
+   ]
+  },
+  {
+   "q": "It rained very heavily last night. We can say it ......... .",
+   "o": [
+    "rained cats and dogs",
+    "rained buckets of water",
+    "rained hard like stones",
+    "rained heavily cats"
+   ],
+   "a": 0,
+   "why": "الـ idiom الصح هو «it rained cats and dogs» بمعنى أمطرت بغزارة.",
+   "owhy": [
+    "",
+    "مش idiom متعارف عليه.",
+    "مش idiom متعارف عليه.",
+    "تركيب غلط للـ idiom."
+   ]
+  }
+ ]
+}

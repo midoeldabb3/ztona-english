@@ -1,0 +1,79 @@
+{
+ "siteTitle": "زتونة الإنجليزي",
+ "grade": "الصف الثالث الثانوي",
+ "year": "٢٠٢٥ / ٢٠٢٦",
+ "units": [
+  {
+   "id": 1,
+   "label": "الوحدة الأولى",
+   "title": "Inside the World of Care",
+   "titleAr": "عالم الرعاية",
+   "part": "الترم الأول",
+   "status": "ready",
+   "file": "unit-1.json",
+   "words": 41,
+   "examCount": 20,
+   "summary": "الرعاية الصحية والتمريض والطوارئ، ومعاها المضارع التام البسيط والمستمر، وكتابة Blog Post."
+  },
+  {
+   "id": 2,
+   "label": "الوحدة الثانية",
+   "title": "The Power of Machines",
+   "titleAr": "قوة الآلات",
+   "part": "الترم الأول",
+   "status": "soon",
+   "file": "unit-2.json",
+   "words": 0,
+   "examCount": 0,
+   "summary": "الآلات في مصر من الروافع للأتمتة، والكلام المنقول (تقارير وأوامر)، والمقال الجدلي."
+  },
+  {
+   "id": 3,
+   "label": "الوحدة الثالثة",
+   "title": "Protect Nature, Protect Future",
+   "titleAr": "احمي الطبيعة",
+   "part": "الترم الأول",
+   "status": "soon",
+   "file": "unit-3.json",
+   "words": 0,
+   "examCount": 0,
+   "summary": "تغير المناخ والعدالة المناخية، وأفعال الاستنتاج في الحاضر والماضي، والمقال الإقناعي."
+  },
+  {
+   "id": 4,
+   "label": "الوحدة الرابعة",
+   "title": "Marine Life",
+   "titleAr": "الحياة البحرية",
+   "part": "الترم الأول",
+   "status": "soon",
+   "file": "unit-4.json",
+   "words": 0,
+   "examCount": 0,
+   "summary": "الشعاب المرجانية والحيتان، والصفات والصفات المركبة، وكتابة قصة قصيرة."
+  },
+  {
+   "id": 5,
+   "label": "الوحدة الخامسة",
+   "title": "From Muscles to Mindset",
+   "titleAr": "من العضلات للعقلية",
+   "part": "الترم الأول",
+   "status": "soon",
+   "file": "unit-5.json",
+   "words": 0,
+   "examCount": 0,
+   "summary": "سوق العمل والمهارات والذكاء الاصطناعي، والسببية have/get، والسرد."
+  },
+  {
+   "id": 6,
+   "label": "الوحدة السادسة",
+   "title": "Let's Hang Out!",
+   "titleAr": "خلّينا نخرج",
+   "part": "الترم الأول",
+   "status": "soon",
+   "file": "unit-6.json",
+   "words": 0,
+   "examCount": 0,
+   "summary": "التواصل الاجتماعي والصداقة، ونقل الأسئلة، وكتابة مراجعة (Review)."
+  }
+ ]
+}
