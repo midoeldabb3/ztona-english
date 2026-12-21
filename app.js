@@ -342,6 +342,15 @@
                 return '<li><span class="e">' + e.e + '</span><span class="a">' + (e.a || "") + "</span></li>";
               }).join("") + "</ul>"
             : "";
+          var tbl = g.table && g.table.head
+            ? '<div class="table-wrap"><table class="gtable"><thead><tr>' + g.table.head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
+              g.table.rows.map(function (r) {
+                return "<tr>" + r.map(function (c, ci) {
+                  var isEn = /^[A-Za-z0-9 ,.'\"()!?\/\-]+$/.test(c);
+                  return '<td' + (isEn ? ' class="en"' : "") + ">" + c + "</td>";
+                }).join("") + "</tr>";
+              }).join("") + "</tbody></table></div>"
+            : "";
           var mis = (g.mistakes || []).length
             ? '<div class="mist"><h5>أخطاء شائعة</h5>' + g.mistakes.map(function (m) {
                 return '<div class="row"><span class="w">✕ ' + m.w + '</span><span class="r">✓ ' + m.r + "</span>" +
@@ -352,7 +361,7 @@
             "<h4>" + g.title + "</h4>" +
             (g.sub ? '<p class="gsub">' + g.sub + "</p>" : "") +
             '<div class="takeaway"><b>النقطة الناقلة</b><span>' + g.point + "</span></div>" +
-            rules + exs + mis +
+            tbl + rules + exs + mis +
           "</article>";
         }).join("");
       app.appendChild(gr);
@@ -528,7 +537,7 @@
       var card = el("article", "qx");
       card.id = "qx-" + i;
       card.innerHTML =
-        '<div class="qx-h"><span class="qx-n">' + ar(i + 1) + "</span><p>" + item.q + "</p></div>" +
+        '<div class="qx-h"><span class="qx-n">' + ar(i + 1) + "</span><p lang=\"en\">" + item.q + "</p></div>" +
         '<div class="opts">' + item.o.map(function (op, oi) {
           return '<button type="button" class="opt" data-q="' + i + '" data-o="' + oi + '">' +
             '<span class="opt-k">' + ["أ", "ب", "ج", "د"][oi] + "</span><span>" + op + "</span></button>";

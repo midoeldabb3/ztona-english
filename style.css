@@ -825,3 +825,18 @@ html[data-theme=dark] .ch-num{color:#160a0d}
   .gram-card,.write-card,.ch-card{padding:14px}
   .steps li{grid-template-columns:24px 1fr}
 }
+
+/* نصوص إنجليزي جوه واجهة عربي: اتجاه لاتيني معزول */
+.unit-hero h1{font-size:clamp(24px,7vw,38px);overflow-wrap:anywhere;line-height:1.35}
+.qx-h p,.rev-q p{direction:ltr;unicode-bidi:isolate;text-align:left;margin:0}
+.opts .opt{text-align:right}
+.opts .opt > span:last-child{direction:ltr;unicode-bidi:isolate;text-align:left}
+.rev-line span{overflow-wrap:anywhere}
+.ch-vocab b{margin-left:4px}
+
+/* جدول مقارنة جوه كارت القواعد */
+.gtable{width:100%;border-collapse:collapse;font-size:13.6px;margin:10px 0 4px;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gtable th,.gtable td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+.gtable thead th{background:var(--emerald-soft);font-size:12.5px;color:var(--emerald-2);font-weight:700}
+.gtable tr:last-child td{border-bottom:0}
+.gtable td.en{direction:ltr;unicode-bidi:isolate;text-align:left}

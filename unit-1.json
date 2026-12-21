@@ -457,7 +457,41 @@
      "r": "How many times have you seen that movie?",
      "n": "عدد المرات = تام بسيط، مش مستمر."
     }
-   ]
+   ],
+   "table": {
+    "head": [
+     "",
+     "التام البسيط",
+     "التام المستمر"
+    ],
+    "rows": [
+     [
+      "الشكل",
+      "have/has + p.p.",
+      "have/has been + V-ing"
+     ],
+     [
+      "بيركّز على",
+      "النتيجة / العدد / الخبرة",
+      "المدة / الاستمرار"
+     ],
+     [
+      "كلمات دالة",
+      "just, already, yet, ever, never",
+      "for, since, how long, all day"
+     ],
+     [
+      "مثال",
+      "I have read the book. (خلصتها)",
+      "I have been reading the book. (لسه بقرا)"
+     ],
+     [
+      "المجهول",
+      "has been + p.p.",
+      "مش مستخدم عمليًا"
+     ]
+    ]
+   }
   },
   {
    "title": "Present Perfect Continuous",
