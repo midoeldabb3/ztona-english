@@ -232,7 +232,7 @@
     var qs = (unit.exam || []).length;
     hero.innerHTML =
       '<span class="kicker"><span class="dot"></span>' + esc(unit.label) + " · " + esc(unit.part || "الترم الأول") + "</span>" +
-      "<h1>" + esc(unit.title) + "</h1>" +
+      "<h1 dir=\"ltr\" style=\"text-align:right\">" + esc(unit.title) + "</h1>" +
       (unit.titleAr ? '<p class="lead">' + esc(unit.titleAr) + "</p>" : "") +
       (unit.tagline ? '<p class="lead">' + esc(unit.tagline) + "</p>" : "") +
       '<div class="hero-meta">' +
@@ -474,7 +474,7 @@
       top.innerHTML =
         '<a class="back-link" href="#/unit/' + unit.id + '">→ ارجع للوحدة</a>' +
         '<div class="exam-title"><span class="exam-kicker">امتحان · ' + esc(unit.label) + "</span>" +
-        "<h1>" + esc(unit.title) + "</h1>" +
+        "<h1 dir=\"ltr\" style=\"text-align:right\">" + esc(unit.title) + "</h1>" +
         "<p>" + ar((unit.exam || []).length) + " سؤال اختياري · " + ar(unit.examMinutes || 20) + " دقيقة</p></div>";
       app.appendChild(top);
 
